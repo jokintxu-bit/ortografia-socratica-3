@@ -1,0 +1,648 @@
+[
+  {
+    "id": "mb-01",
+    "moduleId": "mp-mb-br-bl",
+    "targetWord": "campana",
+    "errorPattern": "Escribir m antes de p (mp)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Suena la",
+      "sentenceAfter": "para salir al patio.",
+      "options": ["campana", "canpana"],
+      "correctOption": "campana"
+    },
+    "deducedRuleSummary": "Delante de «p» y de «b» escribimos SIEMPRE «m» (nunca «n»): «campana», «campo».",
+    "socraticTree": [
+      {
+        "id": "mb-01-s1",
+        "question": "¿Qué letra va justo después en «cam-P-ana»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «p».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «t».",
+            "isCorrect": false,
+            "gentleHint": "Mira la sílaba del medio: cam-PA-na. Hay una «p»."
+          }
+        ]
+      },
+      {
+        "id": "mb-01-s2",
+        "question": "Delante de «p», ¿escribimos «m» o «n»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre «m»: «campana».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«n»: «canpana».",
+            "isCorrect": false,
+            "gentleHint": "Truco sin fallos: antes de «p» y «b» siempre va «m»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Jugamos" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "colunpio", "isErrorTarget": true, "correction": "columpio" },
+        { "text": "del" },
+        { "text": "parque", "suffix": "." }
+      ],
+      "errorWord": "colunpio",
+      "correctWord": "columpio"
+    }
+  },
+  {
+    "id": "mb-02",
+    "moduleId": "mp-mb-br-bl",
+    "targetWord": "tambor",
+    "errorPattern": "Escribir m antes de b (mb)",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Toco" },
+        { "text": "el" },
+        { "text": "tanbor", "isErrorTarget": true, "correction": "tambor" },
+        { "text": "en" },
+        { "text": "música", "suffix": "." }
+      ],
+      "errorWord": "tanbor",
+      "correctWord": "tambor"
+    },
+    "deducedRuleSummary": "Delante de «b» escribimos SIEMPRE «m»: «tambor», «bombero», «alfombra».",
+    "socraticTree": [
+      {
+        "id": "mb-02-s1",
+        "question": "¿Qué letra sigue en «tam-B-or»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «b».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «v».",
+            "isCorrect": false,
+            "gentleHint": "Mira la segunda sílaba: tam-BOR. Lleva «b»."
+          }
+        ]
+      },
+      {
+        "id": "mb-02-s2",
+        "question": "Delante de «b», ¿ponemos «m» o «n»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre «m»: «tambor».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«n»: «tanbor».",
+            "isCorrect": false,
+            "gentleHint": "Antes de «p» y «b» escribimos siempre «m»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "apagó el fuego muy rápido.",
+      "options": ["bombero", "bonbero"],
+      "correctOption": "bombero"
+    }
+  },
+  {
+    "id": "mb-03",
+    "moduleId": "mp-mb-br-bl",
+    "targetWord": "siempre",
+    "errorPattern": "Palabra muy frecuente con mp",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Yo",
+      "sentenceAfter": "me lavo los dientes.",
+      "options": ["siempre", "sienpre"],
+      "correctOption": "siempre"
+    },
+    "deducedRuleSummary": "Como va delante de «p», «siempre» se escribe con «m»: «siempre».",
+    "socraticTree": [
+      {
+        "id": "mb-03-s1",
+        "question": "¿Qué letra va detrás en «siem-P-re»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «p».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «d».",
+            "isCorrect": false,
+            "gentleHint": "Mira la segunda parte: siem-PRE. Hay una «p»."
+          }
+        ]
+      },
+      {
+        "id": "mb-03-s2",
+        "question": "Delante de «p», ¿qué letra va siempre?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «m»: «siempre».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La «n»: «sienpre».",
+            "isCorrect": false,
+            "gentleHint": "Nunca escribimos «np». Siempre «mp»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Hoy" },
+        { "text": "hace" },
+        { "text": "muy" },
+        { "text": "buen" },
+        { "text": "tienpo", "isErrorTarget": true, "correction": "tiempo", "suffix": "." }
+      ],
+      "errorWord": "tienpo",
+      "correctWord": "tiempo"
+    }
+  },
+  {
+    "id": "mb-04",
+    "moduleId": "mp-mb-br-bl",
+    "targetWord": "sombrero",
+    "errorPattern": "Combinar mb y br",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "mago" },
+        { "text": "lleva" },
+        { "text": "un" },
+        { "text": "sonbrero", "isErrorTarget": true, "correction": "sombrero" },
+        { "text": "negro", "suffix": "." }
+      ],
+      "errorWord": "sonbrero",
+      "correctWord": "sombrero"
+    },
+    "deducedRuleSummary": "«Sombrero» cumple las dos reglas: «m» antes de «b» («som-») y «b» antes de «r» («-bre-»).",
+    "socraticTree": [
+      {
+        "id": "mb-04-s1",
+        "question": "¿Qué letra está justo después de «son-» en «sombrero»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «b».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «c».",
+            "isCorrect": false,
+            "gentleHint": "Separa: som - BRE - ro. Lleva una «b»."
+          }
+        ]
+      },
+      {
+        "id": "mb-04-s2",
+        "question": "Delante de «b», ¿cómo se escribe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «m»: «sombrero».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «n»: «sonbrero».",
+            "isCorrect": false,
+            "gentleHint": "Antes de «b» ponemos siempre «m»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El gato duerme sobre la",
+      "sentenceAfter": ".",
+      "options": ["alfombra", "alfonbra"],
+      "correctOption": "alfombra"
+    }
+  },
+  {
+    "id": "mb-05",
+    "moduleId": "mp-mb-br-bl",
+    "targetWord": "brazo",
+    "errorPattern": "Escribir b antes de r (br)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Levanté el",
+      "sentenceAfter": "para responder en clase.",
+      "options": ["brazo", "vrazo"],
+      "correctOption": "brazo"
+    },
+    "deducedRuleSummary": "Delante de «r» y de «l» escribimos SIEMPRE «b» (nunca «v»): «brazo», «libro».",
+    "socraticTree": [
+      {
+        "id": "mb-05-s1",
+        "question": "¿Qué letra va justo después de la primera en «brazo»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «r» («br-»).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una vocal.",
+            "isCorrect": false,
+            "gentleHint": "Escucha el principio: BR-azo. Lleva una «r»."
+          }
+        ]
+      },
+      {
+        "id": "mb-05-s2",
+        "question": "Delante de «r», ¿usamos «b» o «v»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre «b»: «brazo».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«v»: «vrazo».",
+            "isCorrect": false,
+            "gentleHint": "En español nunca existe «vr». Siempre «br»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Leo" },
+        { "text": "un" },
+        { "text": "livro", "isErrorTarget": true, "correction": "libro" },
+        { "text": "de" },
+        { "text": "animales", "suffix": "." }
+      ],
+      "errorWord": "livro",
+      "correctWord": "libro"
+    }
+  },
+  {
+    "id": "mb-06",
+    "moduleId": "mp-mb-br-bl",
+    "targetWord": "pueblo",
+    "errorPattern": "Escribir b antes de l (bl)",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "En" },
+        { "text": "verano" },
+        { "text": "vamos" },
+        { "text": "al" },
+        { "text": "puevlo", "isErrorTarget": true, "correction": "pueblo", "suffix": "." }
+      ],
+      "errorWord": "puevlo",
+      "correctWord": "pueblo"
+    },
+    "deducedRuleSummary": "Delante de «l» escribimos SIEMPRE «b» (nunca «v»): «pueblo», «blanco», «niebla».",
+    "socraticTree": [
+      {
+        "id": "mb-06-s1",
+        "question": "¿Qué letra está pegada en «pue-BL-o»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «l».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «s».",
+            "isCorrect": false,
+            "gentleHint": "Escucha el final: pue-BLO. Hay una «l»."
+          }
+        ]
+      },
+      {
+        "id": "mb-06-s2",
+        "question": "Delante de «l», ¿escribimos «b» o «v»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre «b»: «pueblo».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«v»: «puevlo».",
+            "isCorrect": false,
+            "gentleHint": "En español nunca existe «vl». Siempre «bl»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El conejo es de color",
+      "sentenceAfter": ".",
+      "options": ["blanco", "vlanco"],
+      "correctOption": "blanco"
+    }
+  },
+  {
+    "id": "mb-07",
+    "moduleId": "mp-mb-br-bl",
+    "targetWord": "invierno",
+    "errorPattern": "Escribir n antes de v (nv)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En",
+      "sentenceAfter": "hace mucho frío.",
+      "options": ["invierno", "imvierno"],
+      "correctOption": "invierno"
+    },
+    "deducedRuleSummary": "Con «p» y «b» va «m» (mp, mb), pero delante de «v» va SIEMPRE «n» (nv): «invierno».",
+    "socraticTree": [
+      {
+        "id": "mb-07-s1",
+        "question": "¿Qué letra va detrás en «in-V-ierno»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «v».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «b».",
+            "isCorrect": false,
+            "gentleHint": "Mira la segunda sílaba: in-VIER-no. Es una «v»."
+          }
+        ]
+      },
+      {
+        "id": "mb-07-s2",
+        "question": "Delante de «v», ¿escribimos «n» o «m»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre «n»: «invierno».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«m»: «imvierno».",
+            "isCorrect": false,
+            "gentleHint": "La «m» solo va con «p» y «b». Con «v» va siempre «n»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Voy" },
+        { "text": "a" },
+        { "text": "imvitar", "isErrorTarget": true, "correction": "invitar" },
+        { "text": "a" },
+        { "text": "mis" },
+        { "text": "amigos", "suffix": "." }
+      ],
+      "errorWord": "imvitar",
+      "correctWord": "invitar"
+    }
+  },
+  {
+    "id": "mb-08",
+    "moduleId": "mp-mb-br-bl",
+    "targetWord": "biblioteca",
+    "errorPattern": "Grupo bl en biblioteca y hablar",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Leemos" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "bivlioteca", "isErrorTarget": true, "correction": "biblioteca" },
+        { "text": "del" },
+        { "text": "cole", "suffix": "." }
+      ],
+      "errorWord": "bivlioteca",
+      "correctWord": "biblioteca"
+    },
+    "deducedRuleSummary": "En «biblioteca» y «hablar» aparece el grupo «bl», que va siempre con «b».",
+    "socraticTree": [
+      {
+        "id": "mb-08-s1",
+        "question": "¿Qué letra está pegada en «bi-BLIO-teca»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «l».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «p».",
+            "isCorrect": false,
+            "gentleHint": "Escucha: bi-BLIO-teca. Hay una «l»."
+          }
+        ]
+      },
+      {
+        "id": "mb-08-s2",
+        "question": "Delante de «l», ¿qué letra va siempre?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «b»: «biblioteca».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La «v»: «bivlioteca».",
+            "isCorrect": false,
+            "gentleHint": "Siempre escribimos «bl», nunca «vl»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Hay que",
+      "sentenceAfter": "despacio para entendernos bien.",
+      "options": ["hablar", "havlar"],
+      "correctOption": "hablar"
+    }
+  },
+  {
+    "id": "mb-09",
+    "moduleId": "mp-mb-br-bl",
+    "targetWord": "abrigo",
+    "errorPattern": "Grupo br en abrigo y bruja",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Ponte el",
+      "sentenceAfter": "porque llueve fuera.",
+      "options": ["abrigo", "avrigo"],
+      "correctOption": "abrigo"
+    },
+    "deducedRuleSummary": "Delante de «r» escribimos siempre «b»: «abrigo», «bruja», «cabra».",
+    "socraticTree": [
+      {
+        "id": "mb-09-s1",
+        "question": "¿Qué letra va justo después en «a-BR-igo»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «r».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «n».",
+            "isCorrect": false,
+            "gentleHint": "Separa: a - BRI - go. Hay una «r»."
+          }
+        ]
+      },
+      {
+        "id": "mb-09-s2",
+        "question": "Delante de «r», ¿ponemos «b» o «v»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre «b»: «abrigo».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«v»: «avrigo».",
+            "isCorrect": false,
+            "gentleHint": "Con «r» y «l» siempre va «b»: br, bl."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "La" },
+        { "text": "vruja", "isErrorTarget": true, "correction": "bruja" },
+        { "text": "del" },
+        { "text": "cuento" },
+        { "text": "es" },
+        { "text": "buena", "suffix": "." }
+      ],
+      "errorWord": "vruja",
+      "correctWord": "bruja"
+    }
+  },
+  {
+    "id": "mb-10",
+    "moduleId": "mp-mb-br-bl",
+    "targetWord": "cumpleaños",
+    "errorPattern": "Repaso de mp en palabras cotidianas",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Hoy" },
+        { "text": "es" },
+        { "text": "el" },
+        { "text": "cunpleaños", "isErrorTarget": true, "correction": "cumpleaños" },
+        { "text": "de" },
+        { "text": "Ana", "suffix": "." }
+      ],
+      "errorWord": "cunpleaños",
+      "correctWord": "cumpleaños"
+    },
+    "deducedRuleSummary": "En «cumpleaños» y «campeón» va «p» detrás, así que escribimos «m» (mp).",
+    "socraticTree": [
+      {
+        "id": "mb-10-s1",
+        "question": "¿Qué letra va justo después de «cum-» en «cumpleaños»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «p».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «v».",
+            "isCorrect": false,
+            "gentleHint": "Mira despacio: cum-PLE-años. Lleva una «p»."
+          }
+        ]
+      },
+      {
+        "id": "mb-10-s2",
+        "question": "Delante de «p», ¿qué letra escribimos siempre?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «m»: «cumpleaños».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La «n»: «cunpleaños».",
+            "isCorrect": false,
+            "gentleHint": "Antes de «p» y «b» siempre va «m»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Nuestro equipo quedó",
+      "sentenceAfter": "del torneo.",
+      "options": ["campeón", "canpeón"],
+      "correctOption": "campeón"
+    }
+  }
+]

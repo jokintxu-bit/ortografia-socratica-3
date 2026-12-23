@@ -1,0 +1,648 @@
+[
+  {
+    "id": "rr-01",
+    "moduleId": "sonido-r-rr",
+    "targetWord": "perro",
+    "errorPattern": "Doble rr entre dos vocales",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "corre a por la pelota.",
+      "options": ["perro", "pero"],
+      "correctOption": "perro"
+    },
+    "deducedRuleSummary": "Cuando el sonido «r» fuerte va entre dos vocales, escribimos «rr»: «perro», «tierra».",
+    "socraticTree": [
+      {
+        "id": "rr-01-s1",
+        "question": "¿Cómo suena la «r» en «perro»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Fuerte, entre dos vocales (e - o).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Suave, como en «pera».",
+            "isCorrect": false,
+            "gentleHint": "Di «pe-RRO» en voz alta: suena muy fuerte."
+          }
+        ]
+      },
+      {
+        "id": "rr-01-s2",
+        "question": "Entre dos vocales, ¿cómo escribimos ese sonido fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con dos erres: «perro».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con una erre: «pero».",
+            "isCorrect": false,
+            "gentleHint": "Entre vocales, una sola «r» suena suave («pero»)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "La" },
+        { "text": "maceta" },
+        { "text": "tiene" },
+        { "text": "tiera", "isErrorTarget": true, "correction": "tierra" },
+        { "text": "mojada", "suffix": "." }
+      ],
+      "errorWord": "tiera",
+      "correctWord": "tierra"
+    }
+  },
+  {
+    "id": "rr-02",
+    "moduleId": "sonido-r-rr",
+    "targetWord": "ratón",
+    "errorPattern": "Una sola r al empezar palabra",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "rratón", "isErrorTarget": true, "correction": "ratón" },
+        { "text": "come" },
+        { "text": "queso", "suffix": "." }
+      ],
+      "errorWord": "rratón",
+      "correctWord": "ratón"
+    },
+    "deducedRuleSummary": "Al empezar una palabra escribimos SIEMPRE una sola «r»: «ratón», «río», «rosa».",
+    "socraticTree": [
+      {
+        "id": "rr-02-s1",
+        "question": "¿Dónde está el sonido fuerte en «ratón»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Al principio de la palabra.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En medio, entre dos vocales.",
+            "isCorrect": false,
+            "gentleHint": "Mira la primera letra: empieza por «r»."
+          }
+        ]
+      },
+      {
+        "id": "rr-02-s2",
+        "question": "¿Podemos empezar una palabra con «rr»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nunca. Siempre va una sola «r»: «ratón».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí: «rratón».",
+            "isCorrect": false,
+            "gentleHint": "Ninguna palabra empieza por «rr». Pon solo una «r»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "lleva agua muy limpia.",
+      "options": ["río", "rrío"],
+      "correctOption": "río"
+    }
+  },
+  {
+    "id": "rr-03",
+    "moduleId": "sonido-r-rr",
+    "targetWord": "sonrisa",
+    "errorPattern": "Una sola r después de n",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La niña tiene una gran",
+      "sentenceAfter": ".",
+      "options": ["sonrisa", "sonrrisa"],
+      "correctOption": "sonrisa"
+    },
+    "deducedRuleSummary": "Después de «l, n, s», el sonido «r» suena fuerte con UNA sola «r»: «sonrisa», «enredo».",
+    "socraticTree": [
+      {
+        "id": "rr-03-s1",
+        "question": "¿Qué letra está justo antes de la «r» en «sonrisa»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «n».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una vocal (a, e, i, o, u).",
+            "isCorrect": false,
+            "gentleHint": "Mira despacio: so-N-risa. Antes va una «n»."
+          }
+        ]
+      },
+      {
+        "id": "rr-03-s2",
+        "question": "Después de «l, n, s», ¿ponemos una «r» o dos «rr»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una sola «r»: «sonrisa».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Dos «rr»: «sonrrisa».",
+            "isCorrect": false,
+            "gentleHint": "La «rr» solo va entre dos vocales. Tras «n» va una «r»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Deshice" },
+        { "text": "el" },
+        { "text": "enrredo", "isErrorTarget": true, "correction": "enredo" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "cuerda", "suffix": "." }
+      ],
+      "errorWord": "enrredo",
+      "correctWord": "enredo"
+    }
+  },
+  {
+    "id": "rr-04",
+    "moduleId": "sonido-r-rr",
+    "targetWord": "alrededor",
+    "errorPattern": "Una sola r después de l",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Jugamos" },
+        { "text": "alrrededor", "isErrorTarget": true, "correction": "alrededor" },
+        { "text": "del" },
+        { "text": "árbol", "suffix": "." }
+      ],
+      "errorWord": "alrrededor",
+      "correctWord": "alrededor"
+    },
+    "deducedRuleSummary": "En «alrededor», la «r» va después de «l». Por eso lleva una sola «r».",
+    "socraticTree": [
+      {
+        "id": "rr-04-s1",
+        "question": "¿Qué letra va justo antes de la «r» en «alrededor»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «l».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una vocal.",
+            "isCorrect": false,
+            "gentleHint": "Mira el inicio: a-L-rededor. Hay una «l»."
+          }
+        ]
+      },
+      {
+        "id": "rr-04-s2",
+        "question": "Después de «l», ¿cuántas «r» escribimos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una sola «r»: «alrededor».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Dos «rr»: «alrrededor».",
+            "isCorrect": false,
+            "gentleHint": "Después de «l, n, s» escribimos siempre una sola «r»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El gato dio vueltas",
+      "sentenceAfter": "de la mesa.",
+      "options": ["alrededor", "alrrededor"],
+      "correctOption": "alrededor"
+    }
+  },
+  {
+    "id": "rr-05",
+    "moduleId": "sonido-r-rr",
+    "targetWord": "pera",
+    "errorPattern": "R suave entre dos vocales",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Merendé una",
+      "sentenceAfter": "muy dulce.",
+      "options": ["pera", "perra"],
+      "correctOption": "pera"
+    },
+    "deducedRuleSummary": "Entre dos vocales, una sola «r» suena suave: «pera», «cara», «loro».",
+    "socraticTree": [
+      {
+        "id": "rr-05-s1",
+        "question": "¿Qué fruta te puedes comer?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una «pera» (sonido suave).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una «perra» (sonido fuerte).",
+            "isCorrect": false,
+            "gentleHint": "Una «perra» es un animal, no una fruta."
+          }
+        ]
+      },
+      {
+        "id": "rr-05-s2",
+        "question": "Para que suene suave entre vocales, ¿cuántas «r» ponemos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una sola «r»: «pera».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Dos «rr»: «perra».",
+            "isCorrect": false,
+            "gentleHint": "Con dos «rr» suena fuerte y cambia el significado."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Me" },
+        { "text": "lavé" },
+        { "text": "la" },
+        { "text": "carra", "isErrorTarget": true, "correction": "cara" },
+        { "text": "con" },
+        { "text": "agua", "suffix": "." }
+      ],
+      "errorWord": "carra",
+      "correctWord": "cara"
+    }
+  },
+  {
+    "id": "rr-06",
+    "moduleId": "sonido-r-rr",
+    "targetWord": "carretera",
+    "errorPattern": "Distinguir rr fuerte y r suave en una palabra",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "coche" },
+        { "text": "va" },
+        { "text": "por" },
+        { "text": "la" },
+        { "text": "caretera", "isErrorTarget": true, "correction": "carretera", "suffix": "." }
+      ],
+      "errorWord": "caretera",
+      "correctWord": "carretera"
+    },
+    "deducedRuleSummary": "En «carretera» la primera es fuerte entre vocales («rr») y la segunda es suave («r»).",
+    "socraticTree": [
+      {
+        "id": "rr-06-s1",
+        "question": "Di «ca-RRE-te-ra». ¿Cómo suena la primera «r»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Fuerte, entre «a» y «e».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Suave, como en «careta».",
+            "isCorrect": false,
+            "gentleHint": "Escucha bien: ca-RRE-te-ra. Suena fuerte."
+          }
+        ]
+      },
+      {
+        "id": "rr-06-s2",
+        "question": "¿Cómo se escribe ese sonido fuerte entre dos vocales?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «rr»: «carretera».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con una «r»: «caretera».",
+            "isCorrect": false,
+            "gentleHint": "Entre vocales, el sonido fuerte lleva siempre «rr»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El conejo ganó la",
+      "sentenceAfter": "del bosque.",
+      "options": ["carrera", "carera"],
+      "correctOption": "carrera"
+    }
+  },
+  {
+    "id": "rr-07",
+    "moduleId": "sonido-r-rr",
+    "targetWord": "pelirrojo",
+    "errorPattern": "Doble rr al juntar dos palabras (peli + rojo)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El niño del cuento es",
+      "sentenceAfter": ".",
+      "options": ["pelirrojo", "pelirojo"],
+      "correctOption": "pelirrojo"
+    },
+    "deducedRuleSummary": "Al juntar «peli + rojo», la «r» queda entre dos vocales (i - o) y necesita «rr»: «pelirrojo».",
+    "socraticTree": [
+      {
+        "id": "rr-07-s1",
+        "question": "En «pe-li-RRO-jo», ¿qué letras rodean el sonido fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dos vocales: «i» y «o».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Está al principio de la palabra.",
+            "isCorrect": false,
+            "gentleHint": "«Rojo» sí empieza por «r», pero en «pelirrojo» queda en medio."
+          }
+        ]
+      },
+      {
+        "id": "rr-07-s2",
+        "question": "Si el sonido fuerte queda entre dos vocales, ¿qué ponemos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Doble «rr»: «pelirrojo».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una sola «r»: «pelirojo».",
+            "isCorrect": false,
+            "gentleHint": "Entre «i» y «o» necesita «rr» para sonar fuerte."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "tejado" },
+        { "text": "tiene" },
+        { "text": "un" },
+        { "text": "pararayos", "isErrorTarget": true, "correction": "pararrayos" },
+        { "text": "alto", "suffix": "." }
+      ],
+      "errorWord": "pararayos",
+      "correctWord": "pararrayos"
+    }
+  },
+  {
+    "id": "rr-08",
+    "moduleId": "sonido-r-rr",
+    "targetWord": "Israel",
+    "errorPattern": "Una sola r después de s y n",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Mi" },
+        { "text": "amigo" },
+        { "text": "Isrrael", "isErrorTarget": true, "correction": "Israel" },
+        { "text": "juega" },
+        { "text": "a" },
+        { "text": "las" },
+        { "text": "cartas", "suffix": "." }
+      ],
+      "errorWord": "Isrrael",
+      "correctWord": "Israel"
+    },
+    "deducedRuleSummary": "Después de «s» (como tras «l» y «n»), siempre va una sola «r»: «Israel», «enroscó».",
+    "socraticTree": [
+      {
+        "id": "rr-08-s1",
+        "question": "¿Qué letra está justo antes de la «r» en «Israel»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «s».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una vocal.",
+            "isCorrect": false,
+            "gentleHint": "Mira despacio: I-S-rael. Hay una «s»."
+          }
+        ]
+      },
+      {
+        "id": "rr-08-s2",
+        "question": "Después de «l, n, s», ¿cuántas «r» escribimos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una sola «r»: «Israel».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Dos «rr»: «Isrrael».",
+            "isCorrect": false,
+            "gentleHint": "Truco: después de «l, n, s» nunca va doble «rr»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La serpiente se",
+      "sentenceAfter": "en la rama del árbol.",
+      "options": ["enroscó", "enrroscó"],
+      "correctOption": "enroscó"
+    }
+  },
+  {
+    "id": "rr-09",
+    "moduleId": "sonido-r-rr",
+    "targetWord": "barro",
+    "errorPattern": "Doble rr entre vocales (barro, gorra)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Me manché las botas de",
+      "sentenceAfter": ".",
+      "options": ["barro", "baro"],
+      "correctOption": "barro"
+    },
+    "deducedRuleSummary": "En «barro» y «gorra», el sonido fuerte va entre dos vocales y lleva «rr».",
+    "socraticTree": [
+      {
+        "id": "rr-09-s1",
+        "question": "¿Qué letras están a los lados del sonido fuerte en «ba-RRO»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dos vocales: «a» y «o».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «l» o la «n».",
+            "isCorrect": false,
+            "gentleHint": "Mira: b-A-rr-O. Está entre «a» y «o»."
+          }
+        ]
+      },
+      {
+        "id": "rr-09-s2",
+        "question": "Entre dos vocales, ¿cómo escribimos el sonido fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «rr»: «barro».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «r»: «baro».",
+            "isCorrect": false,
+            "gentleHint": "Entre vocales, una «r» suena suave. Pon «rr»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Ponte" },
+        { "text": "la" },
+        { "text": "gora", "isErrorTarget": true, "correction": "gorra" },
+        { "text": "para" },
+        { "text": "el" },
+        { "text": "sol", "suffix": "." }
+      ],
+      "errorWord": "gora",
+      "correctWord": "gorra"
+    }
+  },
+  {
+    "id": "rr-10",
+    "moduleId": "sonido-r-rr",
+    "targetWord": "rueda",
+    "errorPattern": "Repaso de r inicial",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Hinchamos" },
+        { "text": "la" },
+        { "text": "rrueda", "isErrorTarget": true, "correction": "rueda" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "bici", "suffix": "." }
+      ],
+      "errorWord": "rrueda",
+      "correctWord": "rueda"
+    },
+    "deducedRuleSummary": "Al principio de palabra siempre va una sola «r», aunque suene fuerte: «rueda», «ruido».",
+    "socraticTree": [
+      {
+        "id": "rr-10-s1",
+        "question": "¿Dónde suena la «r» en «rueda»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Al principio de la palabra.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Entre dos vocales.",
+            "isCorrect": false,
+            "gentleHint": "Es la primera letra de la palabra."
+          }
+        ]
+      },
+      {
+        "id": "rr-10-s2",
+        "question": "¿Con cuántas «r» empieza «rueda»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con una sola «r»: «rueda».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con dos «rr»: «rrueda».",
+            "isCorrect": false,
+            "gentleHint": "Nunca empezamos una palabra con «rr»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "del timbre avisó del recreo.",
+      "options": ["ruido", "rruido"],
+      "correctOption": "ruido"
+    }
+  }
+]

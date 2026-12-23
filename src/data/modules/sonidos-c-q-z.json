@@ -1,0 +1,648 @@
+[
+  {
+    "id": "cqz-01",
+    "moduleId": "sonidos-c-q-z",
+    "targetWord": "queso",
+    "errorPattern": "Escribir que (no ce)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El ratón come un trozo de",
+      "sentenceAfter": ".",
+      "options": ["queso", "ceso"],
+      "correctOption": "queso"
+    },
+    "deducedRuleSummary": "Con «e», el sonido fuerte de «casa» se escribe con «qu»: «queso», «parque».",
+    "socraticTree": [
+      {
+        "id": "cqz-01-s1",
+        "question": "¿Qué vocal va justo después del primer sonido en «queso»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal «e».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La vocal «a».",
+            "isCorrect": false,
+            "gentleHint": "Escucha el principio: QUE - so. Lleva «e»."
+          }
+        ]
+      },
+      {
+        "id": "cqz-01-s2",
+        "question": "Delante de «e», ¿cómo escribimos «que»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «qu»: «queso».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «c»: «ceso».",
+            "isCorrect": false,
+            "gentleHint": "«Ce» suena suave como «cena». Para sonar fuerte va «qu»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Hoy" },
+        { "text": "jugamos" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "parce", "isErrorTarget": true, "correction": "parque", "suffix": "." }
+      ],
+      "errorWord": "parce",
+      "correctWord": "parque"
+    }
+  },
+  {
+    "id": "cqz-02",
+    "moduleId": "sonidos-c-q-z",
+    "targetWord": "mosquito",
+    "errorPattern": "Escribir qui (no ci)",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Un" },
+        { "text": "moscito", "isErrorTarget": true, "correction": "mosquito" },
+        { "text": "vuela" },
+        { "text": "por" },
+        { "text": "mi" },
+        { "text": "cuarto", "suffix": "." }
+      ],
+      "errorWord": "moscito",
+      "correctWord": "mosquito"
+    },
+    "deducedRuleSummary": "Con «i», el sonido fuerte de «casa» se escribe con «qu»: «mosquito», «equipo».",
+    "socraticTree": [
+      {
+        "id": "cqz-02-s1",
+        "question": "¿Cómo suena «ci» si lees «mos-ci-to»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Suena suave, como en «cine».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Suena fuerte, como en «quince».",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: «ci» suena como «cine» o «cielo»."
+          }
+        ]
+      },
+      {
+        "id": "cqz-02-s2",
+        "question": "Para que suene «qui» fuerte, ¿qué escribimos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«qu» + «i»: «mosquito».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«c» + «i»: «moscito».",
+            "isCorrect": false,
+            "gentleHint": "La serie es: ca, que, qui, co, cu."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Nuestro",
+      "sentenceAfter": "ganó el partido de hoy.",
+      "options": ["equipo", "ecipo"],
+      "correctOption": "equipo"
+    }
+  },
+  {
+    "id": "cqz-03",
+    "moduleId": "sonidos-c-q-z",
+    "targetWord": "caracol",
+    "errorPattern": "Escribir ca, co, cu con c",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Vi un",
+      "sentenceAfter": "despacio por la hoja.",
+      "options": ["caracol", "quaracol"],
+      "correctOption": "caracol"
+    },
+    "deducedRuleSummary": "Con «a, o, u» escribimos siempre «c»: «ca, co, cu» (caracol, conejo, cuento).",
+    "socraticTree": [
+      {
+        "id": "cqz-03-s1",
+        "question": "¿Con qué vocal empieza «ca-ra-col»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con la vocal «a».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con la vocal «e».",
+            "isCorrect": false,
+            "gentleHint": "Escucha la primera sílaba: CA - ra - col."
+          }
+        ]
+      },
+      {
+        "id": "cqz-03-s2",
+        "question": "Delante de «a, o, u», ¿usamos «c» o «qu»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Usamos «c»: «caracol».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Usamos «qu»: «quaracol».",
+            "isCorrect": false,
+            "gentleHint": "«Qu» solo va con «e» y con «i» (que, qui)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Leímos" },
+        { "text": "un" },
+        { "text": "quuento", "isErrorTarget": true, "correction": "cuento" },
+        { "text": "de" },
+        { "text": "dragones", "suffix": "." }
+      ],
+      "errorWord": "quuento",
+      "correctWord": "cuento"
+    }
+  },
+  {
+    "id": "cqz-04",
+    "moduleId": "sonidos-c-q-z",
+    "targetWord": "cereza",
+    "errorPattern": "Escribir ce (no ze)",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "pastel" },
+        { "text": "tiene" },
+        { "text": "una" },
+        { "text": "zereza", "isErrorTarget": true, "correction": "cereza" },
+        { "text": "roja", "suffix": "." }
+      ],
+      "errorWord": "zereza",
+      "correctWord": "cereza"
+    },
+    "deducedRuleSummary": "La familia es «za, ce, ci, zo, zu»: delante de «e» va «c» («cereza», «cebra»).",
+    "socraticTree": [
+      {
+        "id": "cqz-04-s1",
+        "question": "¿Qué vocal lleva la primera sílaba de «ce-re-za»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal «e».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La vocal «a».",
+            "isCorrect": false,
+            "gentleHint": "Escucha el inicio: CE - re - za."
+          }
+        ]
+      },
+      {
+        "id": "cqz-04-s2",
+        "question": "Delante de «e», ¿escribimos «ce» o «ze»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«ce»: «cereza».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«ze»: «zereza».",
+            "isCorrect": false,
+            "gentleHint": "Recuerda la serie: za, ce, ci, zo, zu."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La",
+      "sentenceAfter": "tiene rayas blancas y negras.",
+      "options": ["cebra", "zebra"],
+      "correctOption": "cebra"
+    }
+  },
+  {
+    "id": "cqz-05",
+    "moduleId": "sonidos-c-q-z",
+    "targetWord": "bicicleta",
+    "errorPattern": "Escribir ci (no zi)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El sábado paseo en",
+      "sentenceAfter": "con casco.",
+      "options": ["bicicleta", "bizicleta"],
+      "correctOption": "bicicleta"
+    },
+    "deducedRuleSummary": "Delante de «i», escribimos siempre «ci»: «bicicleta», «cine», «cielo».",
+    "socraticTree": [
+      {
+        "id": "cqz-05-s1",
+        "question": "¿Qué vocal sigue en «bi-ci-cle-ta»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal «i».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La vocal «o».",
+            "isCorrect": false,
+            "gentleHint": "Separa en sílabas: bi - CI - cle - ta."
+          }
+        ]
+      },
+      {
+        "id": "cqz-05-s2",
+        "question": "En la serie «za, ce, ci, zo, zu», ¿qué va con «i»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«ci»: «bicicleta».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«zi»: «bizicleta».",
+            "isCorrect": false,
+            "gentleHint": "Con «e» y con «i» usamos «c»: ce, ci."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "domingo" },
+        { "text": "fuimos" },
+        { "text": "al" },
+        { "text": "zine", "isErrorTarget": true, "correction": "cine" },
+        { "text": "juntos", "suffix": "." }
+      ],
+      "errorWord": "zine",
+      "correctWord": "cine"
+    }
+  },
+  {
+    "id": "cqz-06",
+    "moduleId": "sonidos-c-q-z",
+    "targetWord": "zapato",
+    "errorPattern": "Escribir za, zo, zu con z",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Ataré" },
+        { "text": "el" },
+        { "text": "cordón" },
+        { "text": "de" },
+        { "text": "mi" },
+        { "text": "capato", "isErrorTarget": true, "correction": "zapato", "suffix": "." }
+      ],
+      "errorWord": "capato",
+      "correctWord": "zapato"
+    },
+    "deducedRuleSummary": "Con «a, o, u» escribimos «z»: «za, zo, zu» (zapato, zumo, manzana).",
+    "socraticTree": [
+      {
+        "id": "cqz-06-s1",
+        "question": "Si escribimos «capato», ¿cómo suena «ca»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Suena como «casa», no como «zapato».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Suena igual que «za».",
+            "isCorrect": false,
+            "gentleHint": "Lee despacio «ca-pa-to»: suena como «capa»."
+          }
+        ]
+      },
+      {
+        "id": "cqz-06-s2",
+        "question": "¿Qué letra necesitamos con «a, o, u»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «z»: «zapato».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La «c»: «capato».",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: za, ce, ci, zo, zu."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Bebo un vaso de",
+      "sentenceAfter": "de naranja.",
+      "options": ["zumo", "cumo"],
+      "correctOption": "zumo"
+    }
+  },
+  {
+    "id": "cqz-07",
+    "moduleId": "sonidos-c-q-z",
+    "targetWord": "paquete",
+    "errorPattern": "Que en medio de la palabra",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Llegó un",
+      "sentenceAfter": "grande con libros nuevos.",
+      "options": ["paquete", "pacete"],
+      "correctOption": "paquete"
+    },
+    "deducedRuleSummary": "En medio de la palabra también usamos «que»: «paquete», «raqueta».",
+    "socraticTree": [
+      {
+        "id": "cqz-07-s1",
+        "question": "¿Qué sílaba suena en medio de «pa-que-te»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«que» fuerte (como «queso»).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«ce» suave (como «cena»).",
+            "isCorrect": false,
+            "gentleHint": "No decimos «pa-ce-te», decimos «pa-QUE-te»."
+          }
+        ]
+      },
+      {
+        "id": "cqz-07-s2",
+        "question": "¿Cómo se escribe esa sílaba con «e»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «qu»: «paquete».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «c»: «pacete».",
+            "isCorrect": false,
+            "gentleHint": "Con «e» siempre usamos «qu»: que."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Guardé" },
+        { "text": "mi" },
+        { "text": "raceta", "isErrorTarget": true, "correction": "raqueta" },
+        { "text": "de" },
+        { "text": "tenis", "suffix": "." }
+      ],
+      "errorWord": "raceta",
+      "correctWord": "raqueta"
+    }
+  },
+  {
+    "id": "cqz-08",
+    "moduleId": "sonidos-c-q-z",
+    "targetWord": "peces",
+    "errorPattern": "Cambiar z por c al hablar de varios (pez → peces)",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "En" },
+        { "text": "el" },
+        { "text": "mar" },
+        { "text": "nadan" },
+        { "text": "muchos" },
+        { "text": "pezes", "isErrorTarget": true, "correction": "peces", "suffix": "." }
+      ],
+      "errorWord": "pezes",
+      "correctWord": "peces"
+    },
+    "deducedRuleSummary": "Si uno acaba en «z» (pez, lápiz), varios llevan «c»: «peces», «lápices».",
+    "socraticTree": [
+      {
+        "id": "cqz-08-s1",
+        "question": "Uno es «pez» (con «z»). Al decir varios, ¿qué vocal viene después?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal «e» («-ces»).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La vocal «a».",
+            "isCorrect": false,
+            "gentleHint": "Escucha: pe - CES. Viene una «e»."
+          }
+        ]
+      },
+      {
+        "id": "cqz-08-s2",
+        "question": "Delante de «e», ¿la «z» cambia a «c»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí: «peces».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No: «pezes».",
+            "isCorrect": false,
+            "gentleHint": "En español nunca escribimos «ze»: cambia a «ce»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Tengo una caja con",
+      "sentenceAfter": "de colores.",
+      "options": ["lápices", "lápizes"],
+      "correctOption": "lápices"
+    }
+  },
+  {
+    "id": "cqz-09",
+    "moduleId": "sonidos-c-q-z",
+    "targetWord": "calabaza",
+    "errorPattern": "Distinguir ca y za en la misma palabra",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Cenamos crema de",
+      "sentenceAfter": "y patata.",
+      "options": ["calabaza", "calabaca"],
+      "correctOption": "calabaza"
+    },
+    "deducedRuleSummary": "«Calabaza» empieza por «ca» (fuerte) y termina por «za» (como «zapato»).",
+    "socraticTree": [
+      {
+        "id": "cqz-09-s1",
+        "question": "¿Cómo suena el final de «ca-la-ba-za»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Como «zapato» («za»).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Como «casa» («ca»).",
+            "isCorrect": false,
+            "gentleHint": "No decimos «calabaCA», decimos «calabaZA»."
+          }
+        ]
+      },
+      {
+        "id": "cqz-09-s2",
+        "question": "Entonces, ¿con qué letra acaba «calabaza»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «z»: «calabaza».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «c»: «calabaca».",
+            "isCorrect": false,
+            "gentleHint": "Con «a», ese sonido siempre lleva «z» (za)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Me" },
+        { "text": "late" },
+        { "text": "rápido" },
+        { "text": "el" },
+        { "text": "coracón", "isErrorTarget": true, "correction": "corazón", "suffix": "." }
+      ],
+      "errorWord": "coracón",
+      "correctWord": "corazón"
+    }
+  },
+  {
+    "id": "cqz-10",
+    "moduleId": "sonidos-c-q-z",
+    "targetWord": "pequeño",
+    "errorPattern": "Repaso de que y ci",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Mi" },
+        { "text": "hermano" },
+        { "text": "peceño", "isErrorTarget": true, "correction": "pequeño" },
+        { "text": "va" },
+        { "text": "en" },
+        { "text": "patinete", "suffix": "." }
+      ],
+      "errorWord": "peceño",
+      "correctWord": "pequeño"
+    },
+    "deducedRuleSummary": "En «pequeño», el sonido fuerte delante de «e» se escribe con «qu»: «pe-que-ño».",
+    "socraticTree": [
+      {
+        "id": "cqz-10-s1",
+        "question": "Lee «pe-ce-ño». ¿Suena bien?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, «ce» suena suave y necesitamos «que».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, suena igual que «pequeño».",
+            "isCorrect": false,
+            "gentleHint": "«Ce» suena como «cena». Queremos «que» como «queso»."
+          }
+        ]
+      },
+      {
+        "id": "cqz-10-s2",
+        "question": "¿Cuál es la palabra bien escrita?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«pequeño».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«peceño».",
+            "isCorrect": false,
+            "gentleHint": "Con «e», el sonido fuerte va siempre con «qu»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "hizo unas galletas muy ricas.",
+      "options": ["cocinero", "cosinero"],
+      "correctOption": "cocinero"
+    }
+  }
+]

@@ -1,0 +1,649 @@
+[
+  {
+    "id": "mp-01",
+    "moduleId": "mayusculas-y-punto",
+    "targetWord": "Hoy",
+    "errorPattern": "Mayúscula al empezar una frase",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "vamos al parque con clase.",
+      "options": ["Hoy", "hoy"],
+      "correctOption": "Hoy"
+    },
+    "deducedRuleSummary": "La primera palabra de una frase empieza siempre con mayúscula: «Hoy vamos al parque».",
+    "socraticTree": [
+      {
+        "id": "mp-01-s1",
+        "question": "¿Dónde está la palabra «Hoy»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Al principio de la frase.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Al final de la frase.",
+            "isCorrect": false,
+            "gentleHint": "Mira el inicio: «Hoy» es la primera palabra."
+          }
+        ]
+      },
+      {
+        "id": "mp-01-s2",
+        "question": "¿Cómo empieza la primera palabra de una frase?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con letra mayúscula: «Hoy».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con letra minúscula: «hoy».",
+            "isCorrect": false,
+            "gentleHint": "Siempre empezamos las frases con letra grande (mayúscula)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "mañana", "isErrorTarget": true, "correction": "Mañana" },
+        { "text": "traigo" },
+        { "text": "mi" },
+        { "text": "libro" },
+        { "text": "nuevo", "suffix": "." }
+      ],
+      "errorWord": "mañana",
+      "correctWord": "Mañana"
+    }
+  },
+  {
+    "id": "mp-02",
+    "moduleId": "mayusculas-y-punto",
+    "targetWord": "Lucía",
+    "errorPattern": "Mayúscula en nombres de personas",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Mi" },
+        { "text": "amiga" },
+        { "text": "lucía", "isErrorTarget": true, "correction": "Lucía" },
+        { "text": "dibuja" },
+        { "text": "muy" },
+        { "text": "bien", "suffix": "." }
+      ],
+      "errorWord": "lucía",
+      "correctWord": "Lucía"
+    },
+    "deducedRuleSummary": "Los nombres de persona llevan siempre mayúscula: «Lucía», «Iker», «Ana».",
+    "socraticTree": [
+      {
+        "id": "mp-02-s1",
+        "question": "¿Qué es «Lucía» en esta frase?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El nombre de una niña.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Un objeto de clase.",
+            "isCorrect": false,
+            "gentleHint": "Lee otra vez: «Mi amiga Lucía...» es una persona."
+          }
+        ]
+      },
+      {
+        "id": "mp-02-s2",
+        "question": "¿Cómo escribimos el nombre de una persona?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con mayúscula: «Lucía».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con minúscula: «lucía».",
+            "isCorrect": false,
+            "gentleHint": "Tu nombre y el de tus amigos siempre empiezan con mayúscula."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Ayer jugué al fútbol con",
+      "sentenceAfter": "en el patio.",
+      "options": ["Iker", "iker"],
+      "correctOption": "Iker"
+    }
+  },
+  {
+    "id": "mp-03",
+    "moduleId": "mayusculas-y-punto",
+    "targetWord": "Bilbao",
+    "errorPattern": "Mayúscula en nombres de ciudades",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El sábado vamos a",
+      "sentenceAfter": "en tren.",
+      "options": ["Bilbao", "bilbao"],
+      "correctOption": "Bilbao"
+    },
+    "deducedRuleSummary": "Los nombres de ciudades y pueblos llevan siempre mayúscula: «Bilbao», «Getxo».",
+    "socraticTree": [
+      {
+        "id": "mp-03-s1",
+        "question": "¿Qué es «Bilbao»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El nombre de una ciudad.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Un día de la semana.",
+            "isCorrect": false,
+            "gentleHint": "Fíjate: vamos a Bilbao en tren. Es un lugar."
+          }
+        ]
+      },
+      {
+        "id": "mp-03-s2",
+        "question": "¿Cómo se escriben los nombres de ciudades?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con mayúscula: «Bilbao».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con minúscula: «bilbao».",
+            "isCorrect": false,
+            "gentleHint": "Los nombres de pueblos y ciudades llevan siempre mayúscula."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Mis" },
+        { "text": "primos" },
+        { "text": "viven" },
+        { "text": "en" },
+        { "text": "vitoria", "isErrorTarget": true, "correction": "Vitoria", "suffix": "." }
+      ],
+      "errorWord": "vitoria",
+      "correctWord": "Vitoria"
+    }
+  },
+  {
+    "id": "mp-04",
+    "moduleId": "mayusculas-y-punto",
+    "targetWord": "Luego",
+    "errorPattern": "Mayúscula después de punto",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Comí" },
+        { "text": "una" },
+        { "text": "pera", "suffix": "." },
+        { "text": "luego", "isErrorTarget": true, "correction": "Luego" },
+        { "text": "salí" },
+        { "text": "al" },
+        { "text": "patio", "suffix": "." }
+      ],
+      "errorWord": "luego",
+      "correctWord": "Luego"
+    },
+    "deducedRuleSummary": "Después de un punto (.), la palabra siguiente empieza siempre con mayúscula.",
+    "socraticTree": [
+      {
+        "id": "mp-04-s1",
+        "question": "¿Qué signo hay justo antes de «luego»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Un punto (.).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una coma (,).",
+            "isCorrect": false,
+            "gentleHint": "Mira detrás de «pera.»: hay un punto."
+          }
+        ]
+      },
+      {
+        "id": "mp-04-s2",
+        "question": "¿Cómo empieza la palabra después de un punto?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con mayúscula: «Luego».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con minúscula: «luego».",
+            "isCorrect": false,
+            "gentleHint": "Después de punto empieza una frase nueva: va con mayúscula."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El gato duerme.",
+      "sentenceAfter": "juega con la lana.",
+      "options": ["Después", "después"],
+      "correctOption": "Después"
+    }
+  },
+  {
+    "id": "mp-05",
+    "moduleId": "mayusculas-y-punto",
+    "targetWord": "martes",
+    "errorPattern": "Días de la semana en minúscula",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "tenemos música en el cole.",
+      "options": ["martes", "Martes"],
+      "correctOption": "martes"
+    },
+    "deducedRuleSummary": "En español, los días de la semana van en minúscula: «lunes, martes, sábado».",
+    "socraticTree": [
+      {
+        "id": "mp-05-s1",
+        "question": "¿«martes» está al principio de la frase?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, va después de «El».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, es la primera palabra.",
+            "isCorrect": false,
+            "gentleHint": "La primera palabra de la frase es «El»."
+          }
+        ]
+      },
+      {
+        "id": "mp-05-s2",
+        "question": "¿Cómo van los días de la semana en español?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En minúscula: «martes».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En mayúscula: «Martes».",
+            "isCorrect": false,
+            "gentleHint": "En inglés llevan mayúscula, pero en español van en minúscula."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "Viernes", "isErrorTarget": true, "correction": "viernes" },
+        { "text": "vamos" },
+        { "text": "a" },
+        { "text": "la" },
+        { "text": "piscina", "suffix": "." }
+      ],
+      "errorWord": "Viernes",
+      "correctWord": "viernes"
+    }
+  },
+  {
+    "id": "mp-06",
+    "moduleId": "mayusculas-y-punto",
+    "targetWord": "abril",
+    "errorPattern": "Meses del año en minúscula",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Mi" },
+        { "text": "cumpleaños" },
+        { "text": "es" },
+        { "text": "en" },
+        { "text": "Abril", "isErrorTarget": true, "correction": "abril", "suffix": "." }
+      ],
+      "errorWord": "Abril",
+      "correctWord": "abril"
+    },
+    "deducedRuleSummary": "En español, los meses del año van en minúscula: «enero, abril, mayo».",
+    "socraticTree": [
+      {
+        "id": "mp-06-s1",
+        "question": "¿Qué palabra es un mes del año?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«abril».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«cumpleaños».",
+            "isCorrect": false,
+            "gentleHint": "Busca el nombre del mes: enero, febrero, marzo, abril..."
+          }
+        ]
+      },
+      {
+        "id": "mp-06-s2",
+        "question": "¿Cómo se escriben los meses en español?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En minúscula: «abril».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En mayúscula: «Abril».",
+            "isCorrect": false,
+            "gentleHint": "Igual que los días, los meses van en minúscula en español."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En",
+      "sentenceAfter": "empiezan las vacaciones de verano.",
+      "options": ["junio", "Junio"],
+      "correctOption": "junio"
+    }
+  },
+  {
+    "id": "mp-07",
+    "moduleId": "mayusculas-y-punto",
+    "targetWord": "Toby",
+    "errorPattern": "Mayúscula en nombres de mascotas",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Nuestro perro se llama",
+      "sentenceAfter": "y es muy bueno.",
+      "options": ["Toby", "toby"],
+      "correctOption": "Toby"
+    },
+    "deducedRuleSummary": "El nombre propio de una mascota lleva mayúscula («Toby»), pero «perro» va en minúscula.",
+    "socraticTree": [
+      {
+        "id": "mp-07-s1",
+        "question": "¿Qué es «Toby»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El nombre especial de este perro.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Cualquier perro del mundo.",
+            "isCorrect": false,
+            "gentleHint": "Solo este perro se llama Toby. Es su nombre propio."
+          }
+        ]
+      },
+      {
+        "id": "mp-07-s2",
+        "question": "¿Cómo escribimos el nombre de una mascota?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con mayúscula: «Toby».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con minúscula: «toby».",
+            "isCorrect": false,
+            "gentleHint": "Los nombres de personas y mascotas llevan siempre mayúscula."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "La" },
+        { "text": "gata" },
+        { "text": "nube", "isErrorTarget": true, "correction": "Nube" },
+        { "text": "duerme" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "sofá", "suffix": "." }
+      ],
+      "errorWord": "nube",
+      "correctWord": "Nube"
+    }
+  },
+  {
+    "id": "mp-08",
+    "moduleId": "mayusculas-y-punto",
+    "targetWord": "gato.",
+    "errorPattern": "Punto al final de una frase",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el parque vimos un",
+      "sentenceAfter": "",
+      "options": ["gato.", "gato,"],
+      "correctOption": "gato."
+    },
+    "deducedRuleSummary": "Cuando termina una frase normal, ponemos siempre un punto (.) al final.",
+    "socraticTree": [
+      {
+        "id": "mp-08-s1",
+        "question": "¿La frase «En el parque vimos un gato» ya ha terminado?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, ya cuenta toda la idea.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, le faltan más palabras.",
+            "isCorrect": false,
+            "gentleHint": "Léela en voz alta: la idea está completa."
+          }
+        ]
+      },
+      {
+        "id": "mp-08-s2",
+        "question": "¿Qué signo cierra una frase al final?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El punto: «gato.».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La coma: «gato,».",
+            "isCorrect": false,
+            "gentleHint": "La coma solo hace una pausa corta; el punto cierra la frase."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Hoy" },
+        { "text": "hace" },
+        { "text": "mucho" },
+        { "text": "sol," , "isErrorTarget": true, "correction": "sol." }
+      ],
+      "errorWord": "sol,",
+      "correctWord": "sol."
+    }
+  },
+  {
+    "id": "mp-09",
+    "moduleId": "mayusculas-y-punto",
+    "targetWord": "perro",
+    "errorPattern": "Nombres comunes en minúscula",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "Perro", "isErrorTarget": true, "correction": "perro" },
+        { "text": "corre" },
+        { "text": "por" },
+        { "text": "la" },
+        { "text": "playa", "suffix": "." }
+      ],
+      "errorWord": "Perro",
+      "correctWord": "perro"
+    },
+    "deducedRuleSummary": "Las palabras comunes como «perro», «mesa» o «niño» van en minúscula en medio de la frase.",
+    "socraticTree": [
+      {
+        "id": "mp-09-s1",
+        "question": "¿«perro» es el nombre especial de un solo animal?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, sirve para cualquier perro.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, es como llamarse «Toby».",
+            "isCorrect": false,
+            "gentleHint": "Todos los perros se llaman «perro». No es un nombre propio."
+          }
+        ]
+      },
+      {
+        "id": "mp-09-s2",
+        "question": "Si está en medio de la frase, ¿cómo se escribe «perro»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En minúscula: «perro».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En mayúscula: «Perro».",
+            "isCorrect": false,
+            "gentleHint": "Solo va con mayúscula si empieza frase o es nombre propio."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Guardé el",
+      "sentenceAfter": "dentro de mi mochila.",
+      "options": ["libro", "Libro"],
+      "correctOption": "libro"
+    }
+  },
+  {
+    "id": "mp-10",
+    "moduleId": "mayusculas-y-punto",
+    "targetWord": "Ebro",
+    "errorPattern": "Mayúscula en nombres de ríos y lugares",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El río",
+      "sentenceAfter": "es muy largo.",
+      "options": ["Ebro", "ebro"],
+      "correctOption": "Ebro"
+    },
+    "deducedRuleSummary": "Los nombres propios de ríos y montes llevan mayúscula: «Ebro», «Nervión», «Gorbea».",
+    "socraticTree": [
+      {
+        "id": "mp-10-s1",
+        "question": "¿Qué es «Ebro»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El nombre propio de un río.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Un animal del bosque.",
+            "isCorrect": false,
+            "gentleHint": "Lee la frase: «El río Ebro es muy largo»."
+          }
+        ]
+      },
+      {
+        "id": "mp-10-s2",
+        "question": "¿Cómo se escriben los nombres de ríos y montes?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con mayúscula: «Ebro».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con minúscula: «ebro».",
+            "isCorrect": false,
+            "gentleHint": "Los nombres de ríos, montes y ciudades llevan siempre mayúscula."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Subimos" },
+        { "text": "al" },
+        { "text": "monte" },
+        { "text": "pagasarri", "isErrorTarget": true, "correction": "Pagasarri" },
+        { "text": "en" },
+        { "text": "familia", "suffix": "." }
+      ],
+      "errorWord": "pagasarri",
+      "correctWord": "Pagasarri"
+    }
+  }
+]

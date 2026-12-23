@@ -1,0 +1,648 @@
+[
+  {
+    "id": "pr-01",
+    "moduleId": "primeras-reglas-h-bv-j",
+    "targetWord": "hielo",
+    "errorPattern": "Palabras que empiezan por hie-",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El vaso tiene agua con",
+      "sentenceAfter": ".",
+      "options": ["hielo", "ielo"],
+      "correctOption": "hielo"
+    },
+    "deducedRuleSummary": "Todas las palabras que empiezan por «hie-» o «hue-» llevan «h»: «hielo», «hierba», «huevo».",
+    "socraticTree": [
+      {
+        "id": "pr-01-s1",
+        "question": "¿Con qué sonido empieza «hielo»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Empieza por «ie-» («hie-lo»).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Empieza por «a-».",
+            "isCorrect": false,
+            "gentleHint": "Escucha el principio: HIE - lo."
+          }
+        ]
+      },
+      {
+        "id": "pr-01-s2",
+        "question": "Si una palabra empieza por «ie-», ¿lleva «h» delante?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, siempre: «hielo».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No: «ielo».",
+            "isCorrect": false,
+            "gentleHint": "Truco: delante de «ie-» y «ue-» siempre va «h»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "La" },
+        { "text": "vaca" },
+        { "text": "come" },
+        { "text": "ierba", "isErrorTarget": true, "correction": "hierba" },
+        { "text": "verde", "suffix": "." }
+      ],
+      "errorWord": "ierba",
+      "correctWord": "hierba"
+    }
+  },
+  {
+    "id": "pr-02",
+    "moduleId": "primeras-reglas-h-bv-j",
+    "targetWord": "huevo",
+    "errorPattern": "Palabras que empiezan por hue-",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "La" },
+        { "text": "gallina" },
+        { "text": "puso" },
+        { "text": "un" },
+        { "text": "uevo", "isErrorTarget": true, "correction": "huevo", "suffix": "." }
+      ],
+      "errorWord": "uevo",
+      "correctWord": "huevo"
+    },
+    "deducedRuleSummary": "Todas las palabras que empiezan por «hue-» llevan «h»: «huevo», «huerto», «hueso».",
+    "socraticTree": [
+      {
+        "id": "pr-02-s1",
+        "question": "¿Con qué dos vocales empieza «huevo»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «ue-» («hue-vo»).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «oa-».",
+            "isCorrect": false,
+            "gentleHint": "Escucha el principio: HUE - vo."
+          }
+        ]
+      },
+      {
+        "id": "pr-02-s2",
+        "question": "Delante de «ue-» al principio de palabra, ¿qué letra va siempre?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «h»: «huevo».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Ninguna: «uevo».",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: hie- y hue- llevan siempre «h»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Plantamos tomates en el",
+      "sentenceAfter": ".",
+      "options": ["huerto", "uerto"],
+      "correctOption": "huerto"
+    }
+  },
+  {
+    "id": "pr-03",
+    "moduleId": "primeras-reglas-h-bv-j",
+    "targetWord": "hago",
+    "errorPattern": "Familia de hacer con h",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Por la tarde",
+      "sentenceAfter": "un puzle con mi hermana.",
+      "options": ["hago", "ago"],
+      "correctOption": "hago"
+    },
+    "deducedRuleSummary": "«Hacer» lleva «h», y toda su familia también: «hago, haces, hacemos, hice».",
+    "socraticTree": [
+      {
+        "id": "pr-03-s1",
+        "question": "¿De qué familia es la palabra «hago»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De «hacer» (que lleva «h»).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "De «agua».",
+            "isCorrect": false,
+            "gentleHint": "«Yo hago un puzle» viene de «hacer»."
+          }
+        ]
+      },
+      {
+        "id": "pr-03-s2",
+        "question": "Si «hacer» lleva «h», ¿cómo se escribe «hago»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «h»: «hago».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sin «h»: «ago».",
+            "isCorrect": false,
+            "gentleHint": "Toda la familia de «hacer» conserva la «h»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Ayer" },
+        { "text": "ice", "isErrorTarget": true, "correction": "hice" },
+        { "text": "un" },
+        { "text": "dibujo" },
+        { "text": "muy" },
+        { "text": "bonito", "suffix": "." }
+      ],
+      "errorWord": "ice",
+      "correctWord": "hice"
+    }
+  },
+  {
+    "id": "pr-04",
+    "moduleId": "primeras-reglas-h-bv-j",
+    "targetWord": "jugaba",
+    "errorPattern": "Acciones de antes acabadas en -aba (con b)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Antes yo",
+      "sentenceAfter": "en el parque todos los días.",
+      "options": ["jugaba", "jugava"],
+      "correctOption": "jugaba"
+    },
+    "deducedRuleSummary": "Todas las acciones de antes acabadas en «-aba, -abas, -aban» van SIEMPRE con «b».",
+    "socraticTree": [
+      {
+        "id": "pr-04-s1",
+        "question": "¿Cómo termina la palabra «jugaba»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Termina en «-aba» (una acción de antes).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Termina en «-ía».",
+            "isCorrect": false,
+            "gentleHint": "Escucha el final: ju-ga-BA."
+          }
+        ]
+      },
+      {
+        "id": "pr-04-s2",
+        "question": "Las palabras acabadas en «-aba», ¿se escriben con «b» o con «v»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre con «b»: «jugaba».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «v»: «jugava».",
+            "isCorrect": false,
+            "gentleHint": "Truco infalible: -aba, -abas, -aban siempre con «b»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Los" },
+        { "text": "niños" },
+        { "text": "cantavan", "isErrorTarget": true, "correction": "cantaban" },
+        { "text": "una" },
+        { "text": "canción", "suffix": "." }
+      ],
+      "errorWord": "cantavan",
+      "correctWord": "cantaban"
+    }
+  },
+  {
+    "id": "pr-05",
+    "moduleId": "primeras-reglas-h-bv-j",
+    "targetWord": "estaba",
+    "errorPattern": "Estaba / estaban siempre con b",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "gato" },
+        { "text": "estava", "isErrorTarget": true, "correction": "estaba" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "cama", "suffix": "." }
+      ],
+      "errorWord": "estava",
+      "correctWord": "estaba"
+    },
+    "deducedRuleSummary": "«Estaba, estabas, estábamos, estaban» terminan en «-aba» y llevan siempre «b».",
+    "socraticTree": [
+      {
+        "id": "pr-05-s1",
+        "question": "¿En qué termina «estaba»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En «-aba» (como «jugaba» y «cantaba»).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En «-ave».",
+            "isCorrect": false,
+            "gentleHint": "Escucha el final: es-ta-BA."
+          }
+        ]
+      },
+      {
+        "id": "pr-05-s2",
+        "question": "Entonces, ¿con qué letra se escribe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «b»: «estaba».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «v»: «estava».",
+            "isCorrect": false,
+            "gentleHint": "Todas las formas en «-aba» se escriben siempre con «b»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Mis amigos",
+      "sentenceAfter": "muy contentos ayer.",
+      "options": ["estaban", "estavan"],
+      "correctOption": "estaban"
+    }
+  },
+  {
+    "id": "pr-06",
+    "moduleId": "primeras-reglas-h-bv-j",
+    "targetWord": "suave",
+    "errorPattern": "Palabras que dicen cómo es algo: suave, nuevo (con v)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Esta manta es muy",
+      "sentenceAfter": ".",
+      "options": ["suave", "suabe"],
+      "correctOption": "suave"
+    },
+    "deducedRuleSummary": "Palabras que dicen cómo es algo y acaban en «-ave, -evo, -iva» llevan «v»: «suave», «nuevo».",
+    "socraticTree": [
+      {
+        "id": "pr-06-s1",
+        "question": "¿Qué nos dice «suave» sobre la manta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nos dice cómo es la manta.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es una acción de antes en «-aba».",
+            "isCorrect": false,
+            "gentleHint": "«Suave» dice cómo es la manta al tocarla."
+          }
+        ]
+      },
+      {
+        "id": "pr-06-s2",
+        "question": "¿Con qué letra van «suave» y «nuevo»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «v»: «suave».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «b»: «suabe».",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: suave, breve, nuevo y nueva van con «v»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Tengo" },
+        { "text": "un" },
+        { "text": "lápiz" },
+        { "text": "nuebo", "isErrorTarget": true, "correction": "nuevo" },
+        { "text": "de" },
+        { "text": "color", "suffix": "." }
+      ],
+      "errorWord": "nuebo",
+      "correctWord": "nuevo"
+    }
+  },
+  {
+    "id": "pr-07",
+    "moduleId": "primeras-reglas-h-bv-j",
+    "targetWord": "jirafa",
+    "errorPattern": "Palabras muy frecuentes con j (jirafa, tijeras)",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "La" },
+        { "text": "girafa", "isErrorTarget": true, "correction": "jirafa" },
+        { "text": "tiene" },
+        { "text": "el" },
+        { "text": "cuello" },
+        { "text": "largo", "suffix": "." }
+      ],
+      "errorWord": "girafa",
+      "correctWord": "jirafa"
+    },
+    "deducedRuleSummary": "«Jirafa» y «tijeras» se escriben siempre con «j».",
+    "socraticTree": [
+      {
+        "id": "pr-07-s1",
+        "question": "Recuerda el dibujo de la jirafa: su cuello alto parece una letra. ¿Cuál?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una «j» larga y alta.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una «g» redonda.",
+            "isCorrect": false,
+            "gentleHint": "Truco visual: el cuello largo y la cabeza de la jirafa son como la «j»."
+          }
+        ]
+      },
+      {
+        "id": "pr-07-s2",
+        "question": "¿Cómo se escribe entonces?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «j»: «jirafa».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «g»: «girafa».",
+            "isCorrect": false,
+            "gentleHint": "«Jirafa» se escribe siempre con «j»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Corto el papel con las",
+      "sentenceAfter": ".",
+      "options": ["tijeras", "tigeras"],
+      "correctOption": "tijeras"
+    }
+  },
+  {
+    "id": "pr-08",
+    "moduleId": "primeras-reglas-h-bv-j",
+    "targetWord": "girasol",
+    "errorPattern": "Familia de girar con g (girasol, gigante)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "es una flor amarilla muy grande.",
+      "options": ["girasol", "jirasol"],
+      "correctOption": "girasol"
+    },
+    "deducedRuleSummary": "«Girasol» viene de «girar» + «sol». Como «girar» va con «g», «girasol» también.",
+    "socraticTree": [
+      {
+        "id": "pr-08-s1",
+        "question": "¿Qué hace esta flor buscando el sol?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Gira hacia el sol («girar» + «sol»).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Salta muy alto.",
+            "isCorrect": false,
+            "gentleHint": "Se llama así porque gira buscando el sol."
+          }
+        ]
+      },
+      {
+        "id": "pr-08-s2",
+        "question": "Si «girar» va con «g», ¿cómo va «girasol»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «g»: «girasol».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «j»: «jirasol».",
+            "isCorrect": false,
+            "gentleHint": "La familia de «girar» se escribe siempre con «g»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "jigante", "isErrorTarget": true, "correction": "gigante" },
+        { "text": "del" },
+        { "text": "cuento" },
+        { "text": "es" },
+        { "text": "amable", "suffix": "." }
+      ],
+      "errorWord": "jigante",
+      "correctWord": "gigante"
+    }
+  },
+  {
+    "id": "pr-09",
+    "moduleId": "primeras-reglas-h-bv-j",
+    "targetWord": "castillo",
+    "errorPattern": "Palabras acabadas en -illo, -illa con ll",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Hicimos" },
+        { "text": "un" },
+        { "text": "castiyo", "isErrorTarget": true, "correction": "castillo" },
+        { "text": "de" },
+        { "text": "arena", "suffix": "." }
+      ],
+      "errorWord": "castiyo",
+      "correctWord": "castillo"
+    },
+    "deducedRuleSummary": "Todas las palabras que acaban en «-illo» y «-illa» van SIEMPRE con «ll»: «castillo», «ardilla».",
+    "socraticTree": [
+      {
+        "id": "pr-09-s1",
+        "question": "¿Cómo suena el final de «castillo»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Termina en «-illo».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Termina en «-ar».",
+            "isCorrect": false,
+            "gentleHint": "Escucha el final: cas-ti-LLO."
+          }
+        ]
+      },
+      {
+        "id": "pr-09-s2",
+        "question": "Las palabras acabadas en «-illo» y «-illa», ¿van con «ll» o con «y»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre con «ll»: «castillo».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «y»: «castiyo».",
+            "isCorrect": false,
+            "gentleHint": "Truco: -illo e -illa llevan siempre «ll» (silla, ardilla, cepillo)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La",
+      "sentenceAfter": "subió rápido por el árbol.",
+      "options": ["ardilla", "ardiya"],
+      "correctOption": "ardilla"
+    }
+  },
+  {
+    "id": "pr-10",
+    "moduleId": "primeras-reglas-h-bv-j",
+    "targetWord": "hay",
+    "errorPattern": "Hay y había con h",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el patio",
+      "sentenceAfter": "muchos niños jugando.",
+      "options": ["hay", "ay"],
+      "correctOption": "hay"
+    },
+    "deducedRuleSummary": "«Hay» y «había» (de existir o estar en un sitio) se escriben siempre con «h».",
+    "socraticTree": [
+      {
+        "id": "pr-10-s1",
+        "question": "¿Qué significa «hay» en «En el patio hay muchos niños»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Que están allí, que existen.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Un grito de dolor («¡Ay!»).",
+            "isCorrect": false,
+            "gentleHint": "«¡Ay!» sin «h» es cuando te haces daño. Aquí habla de niños en el patio."
+          }
+        ]
+      },
+      {
+        "id": "pr-10-s2",
+        "question": "Entonces, ¿se escribe con «h» o sin «h»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «h»: «hay».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sin «h»: «ay».",
+            "isCorrect": false,
+            "gentleHint": "«Hay» y «había» llevan siempre «h» al principio."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "En" },
+        { "text": "la" },
+        { "text": "mesa" },
+        { "text": "abía", "isErrorTarget": true, "correction": "había" },
+        { "text": "dos" },
+        { "text": "manzanas", "suffix": "." }
+      ],
+      "errorWord": "abía",
+      "correctWord": "había"
+    }
+  }
+]

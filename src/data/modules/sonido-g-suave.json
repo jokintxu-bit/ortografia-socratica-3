@@ -1,0 +1,649 @@
+[
+  {
+    "id": "gs-01",
+    "moduleId": "sonido-g-suave",
+    "targetWord": "guitarra",
+    "errorPattern": "Sonido g suave delante de i (gui)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Mi tío toca la",
+      "sentenceAfter": "en casa.",
+      "options": ["guitarra", "gitarra"],
+      "correctOption": "guitarra"
+    },
+    "deducedRuleSummary": "Para que la «g» suene suave con «i», ponemos una «u» callada: «guitarra», «águila».",
+    "socraticTree": [
+      {
+        "id": "gs-01-s1",
+        "question": "Si lees «gi-ta-rra» sin «u», ¿cómo suena «gi»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Suena fuerte, como «girasol».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Suena suave, como «gato».",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: «ge, gi» sin «u» suenan fuerte (genio, girasol)."
+          }
+        ]
+      },
+      {
+        "id": "gs-01-s2",
+        "question": "¿Qué letra callada ponemos en medio para que suene suave?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «u»: «guitarra».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Ninguna: «gitarra».",
+            "isCorrect": false,
+            "gentleHint": "Pon la «u» en medio: ga, gue, gui, go, gu."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Un" },
+        { "text": "ágila", "isErrorTarget": true, "correction": "águila" },
+        { "text": "vuela" },
+        { "text": "muy" },
+        { "text": "alto", "suffix": "." }
+      ],
+      "errorWord": "ágila",
+      "correctWord": "águila"
+    }
+  },
+  {
+    "id": "gs-02",
+    "moduleId": "sonido-g-suave",
+    "targetWord": "juguete",
+    "errorPattern": "Sonido g suave delante de e (gue)",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Guardé" },
+        { "text": "mi" },
+        { "text": "jugete", "isErrorTarget": true, "correction": "juguete" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "caja", "suffix": "." }
+      ],
+      "errorWord": "jugete",
+      "correctWord": "juguete"
+    },
+    "deducedRuleSummary": "Para que la «g» suene suave con «e», ponemos la «u» callada: «juguete», «manguera».",
+    "socraticTree": [
+      {
+        "id": "gs-02-s1",
+        "question": "¿Cómo suena la «g» en «juguete»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Suave, como en «gato».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Fuerte, como en «gente».",
+            "isCorrect": false,
+            "gentleHint": "Di «juguete» en voz alta: suena suave."
+          }
+        ]
+      },
+      {
+        "id": "gs-02-s2",
+        "question": "Delante de «e», ¿cómo escribimos ese sonido suave?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «gue»: «juguete».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «ge»: «jugete».",
+            "isCorrect": false,
+            "gentleHint": "Sin «u», «ge» suena como «gente». Pon «gue»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Riego las flores con la",
+      "sentenceAfter": ".",
+      "options": ["manguera", "mangera"],
+      "correctOption": "manguera"
+    }
+  },
+  {
+    "id": "gs-03",
+    "moduleId": "sonido-g-suave",
+    "targetWord": "pingüino",
+    "errorPattern": "Los dos puntitos en güi",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "nada muy rápido en el hielo.",
+      "options": ["pingüino", "pinguino"],
+      "correctOption": "pingüino"
+    },
+    "deducedRuleSummary": "Si la «u» SÍ suena en «güi» o «güe», ponemos dos puntitos encima (ü): «pingüino».",
+    "socraticTree": [
+      {
+        "id": "gs-03-s1",
+        "question": "Di «pingüino» despacio. ¿Suena la «u»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, se oye: pin - GÜI - no.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, está callada.",
+            "isCorrect": false,
+            "gentleHint": "No decimos «pin-GI-no». La «u» sí suena."
+          }
+        ]
+      },
+      {
+        "id": "gs-03-s2",
+        "question": "¿Qué ponemos sobre la «u» para que suene?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dos puntitos: «pingüino».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Nada: «pinguino».",
+            "isCorrect": false,
+            "gentleHint": "Sin los dos puntitos (ü), la «u» se quedaría callada."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "piraguista", "isErrorTarget": true, "correction": "piragüista" },
+        { "text": "rema" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "río", "suffix": "." }
+      ],
+      "errorWord": "piraguista",
+      "correctWord": "piragüista"
+    }
+  },
+  {
+    "id": "gs-04",
+    "moduleId": "sonido-g-suave",
+    "targetWord": "cigüeña",
+    "errorPattern": "Los dos puntitos en güe",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "La" },
+        { "text": "cigueña", "isErrorTarget": true, "correction": "cigüeña" },
+        { "text": "hizo" },
+        { "text": "su" },
+        { "text": "nido" },
+        { "text": "arriba", "suffix": "." }
+      ],
+      "errorWord": "cigueña",
+      "correctWord": "cigüeña"
+    },
+    "deducedRuleSummary": "Como en «cigüeña» la «u» suena delante de «e», lleva dos puntitos: «güe».",
+    "socraticTree": [
+      {
+        "id": "gs-04-s1",
+        "question": "Pronuncia «ci-GÜE-ña». ¿Oyes la «u»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, suena la «u» delante de «e».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, la «u» no suena.",
+            "isCorrect": false,
+            "gentleHint": "Escucha bien: no es «ci-ge-ña», es «ci-GÜE-ña»."
+          }
+        ]
+      },
+      {
+        "id": "gs-04-s2",
+        "question": "¿Cómo escribimos «güe» cuando la «u» suena?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con dos puntitos: «cigüeña».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sin puntitos: «cigueña».",
+            "isCorrect": false,
+            "gentleHint": "Para despertar a la «u», ponle los dos puntitos (ü)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Dejé mi paraguas en el",
+      "sentenceAfter": ".",
+      "options": ["paragüero", "paraguero"],
+      "correctOption": "paragüero"
+    }
+  },
+  {
+    "id": "gs-05",
+    "moduleId": "sonido-g-suave",
+    "targetWord": "agua",
+    "errorPattern": "Sin puntitos en gua",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Bebo un vaso de",
+      "sentenceAfter": "fría.",
+      "options": ["agua", "agüa"],
+      "correctOption": "agua"
+    },
+    "deducedRuleSummary": "En «gua» la «u» ya suena sola. ¡Nunca ponemos dos puntitos delante de «a»!",
+    "socraticTree": [
+      {
+        "id": "gs-05-s1",
+        "question": "¿Qué vocal va después de «gu» en «a-gua»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal «a».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La vocal «e» o «i».",
+            "isCorrect": false,
+            "gentleHint": "Mira el final de «a-gu-a»: es una «a»."
+          }
+        ]
+      },
+      {
+        "id": "gs-05-s2",
+        "question": "¿Ponemos dos puntitos (ü) delante de «a»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, solo en «güe» y «güi»: «agua».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí: «agüa».",
+            "isCorrect": false,
+            "gentleHint": "Los dos puntitos (ü) solo existen con «e» y con «i»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Ponte" },
+        { "text": "los" },
+        { "text": "güantes", "isErrorTarget": true, "correction": "guantes" },
+        { "text": "porque" },
+        { "text": "hace" },
+        { "text": "frío", "suffix": "." }
+      ],
+      "errorWord": "güantes",
+      "correctWord": "guantes"
+    }
+  },
+  {
+    "id": "gs-06",
+    "moduleId": "sonido-g-suave",
+    "targetWord": "guisantes",
+    "errorPattern": "Sin puntitos cuando la u no suena",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Hoy" },
+        { "text": "comemos" },
+        { "text": "arroz" },
+        { "text": "con" },
+        { "text": "güisantes", "isErrorTarget": true, "correction": "guisantes", "suffix": "." }
+      ],
+      "errorWord": "güisantes",
+      "correctWord": "guisantes"
+    },
+    "deducedRuleSummary": "En «guisantes» la «u» está callada, así que NO lleva puntitos: «guisantes».",
+    "socraticTree": [
+      {
+        "id": "gs-06-s1",
+        "question": "Di «guisantes» en voz alta. ¿Suena la «u»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, está callada.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, digo «güi-santes».",
+            "isCorrect": false,
+            "gentleHint": "Escucha bien: decimos «gui-santes», sin pronunciar la «u»."
+          }
+        ]
+      },
+      {
+        "id": "gs-06-s2",
+        "question": "Si la «u» no suena, ¿lleva puntitos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No: «guisantes».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí: «güisantes».",
+            "isCorrect": false,
+            "gentleHint": "Los puntitos solo se ponen cuando la «u» sí suena."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "nos enseñó todo el museo.",
+      "options": ["guía", "güía"],
+      "correctOption": "guía"
+    }
+  },
+  {
+    "id": "gs-07",
+    "moduleId": "sonido-g-suave",
+    "targetWord": "agüita",
+    "errorPattern": "Puntitos al cambiar agua → agüita",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La flor necesita un poco de",
+      "sentenceAfter": ".",
+      "options": ["agüita", "aguita"],
+      "correctOption": "agüita"
+    },
+    "deducedRuleSummary": "En «agüita» la «u» suena delante de «i», por eso lleva dos puntitos: «agüita».",
+    "socraticTree": [
+      {
+        "id": "gs-07-s1",
+        "question": "En «a-GÜI-ta», ¿suena la «u» delante de «i»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, suena la «u».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, está callada.",
+            "isCorrect": false,
+            "gentleHint": "Viene de «agua»: la «u» sigue sonando."
+          }
+        ]
+      },
+      {
+        "id": "gs-07-s2",
+        "question": "¿Cómo hacemos que suene la «u» en «gui»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con dos puntitos: «agüita».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sin puntitos: «aguita».",
+            "isCorrect": false,
+            "gentleHint": "Sin puntitos sonaría «a-gi-ta». Pon «ü»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "La" },
+        { "text": "yeguita", "isErrorTarget": true, "correction": "yegüita" },
+        { "text": "corre" },
+        { "text": "por" },
+        { "text": "el" },
+        { "text": "campo", "suffix": "." }
+      ],
+      "errorWord": "yeguita",
+      "correctWord": "yegüita"
+    }
+  },
+  {
+    "id": "gs-08",
+    "moduleId": "sonido-g-suave",
+    "targetWord": "hormiguero",
+    "errorPattern": "Familia de palabras con gue (hormiga → hormiguero)",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Vimos" },
+        { "text": "un" },
+        { "text": "hormigero", "isErrorTarget": true, "correction": "hormiguero" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "jardín", "suffix": "." }
+      ],
+      "errorWord": "hormigero",
+      "correctWord": "hormiguero"
+    },
+    "deducedRuleSummary": "«Hormiga» suena suave. En «hormiguero» añadimos la «u» callada delante de «e».",
+    "socraticTree": [
+      {
+        "id": "gs-08-s1",
+        "question": "¿De qué palabra viene «hormiguero»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "De «hormiga» (sonido suave).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "De «girasol» (sonido fuerte).",
+            "isCorrect": false,
+            "gentleHint": "Es la casa de las hormigas."
+          }
+        ]
+      },
+      {
+        "id": "gs-08-s2",
+        "question": "Delante de «e», ¿qué ponemos para mantener el sonido suave?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«gue»: «hormiguero».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«ge»: «hormigero».",
+            "isCorrect": false,
+            "gentleHint": "Sin «u», «ge» sonaría fuerte. Escribe «gue»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "del cuento lleva un escudo.",
+      "options": ["guerrero", "gerrero"],
+      "correctOption": "guerrero"
+    }
+  },
+  {
+    "id": "gs-09",
+    "moduleId": "sonido-g-suave",
+    "targetWord": "vergüenza",
+    "errorPattern": "Dos puntitos en vergüenza",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Al salir a leer me dio",
+      "sentenceAfter": ".",
+      "options": ["vergüenza", "verguenza"],
+      "correctOption": "vergüenza"
+    },
+    "deducedRuleSummary": "En «vergüenza» (ver-GÜEN-za) la «u» suena delante de «e», así que lleva puntitos: «güe».",
+    "socraticTree": [
+      {
+        "id": "gs-09-s1",
+        "question": "Di «vergüenza» despacio. ¿Oyes la «u»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, suena: ver - GÜEN - za.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, está callada.",
+            "isCorrect": false,
+            "gentleHint": "Escucha el medio: GÜEN. La «u» sí suena."
+          }
+        ]
+      },
+      {
+        "id": "gs-09-s2",
+        "question": "¿Cómo se escribe entonces?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con dos puntitos: «vergüenza».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sin puntitos: «verguenza».",
+            "isCorrect": false,
+            "gentleHint": "Siempre que la «u» suena en «güe», lleva dos puntitos (ü)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "El" },
+        { "text": "agua" },
+        { "text": "baja" },
+        { "text": "por" },
+        { "text": "el" },
+        { "text": "desague", "isErrorTarget": true, "correction": "desagüe", "suffix": "." }
+      ],
+      "errorWord": "desague",
+      "correctWord": "desagüe"
+    }
+  },
+  {
+    "id": "gs-10",
+    "moduleId": "sonido-g-suave",
+    "targetWord": "guirnalda",
+    "errorPattern": "Repaso de gui y gue sin puntitos",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Colgamos" },
+        { "text": "una" },
+        { "text": "girnalda", "isErrorTarget": true, "correction": "guirnalda" },
+        { "text": "de" },
+        { "text": "papel", "suffix": "." }
+      ],
+      "errorWord": "girnalda",
+      "correctWord": "guirnalda"
+    },
+    "deducedRuleSummary": "En «guirnalda» y «espaguetis» la «g» suena suave y la «u» va callada: «gui», «gue».",
+    "socraticTree": [
+      {
+        "id": "gs-10-s1",
+        "question": "¿Cómo suena la primera sílaba de «guirnalda»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Suave, como «guitarra».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Fuerte, como «girasol».",
+            "isCorrect": false,
+            "gentleHint": "Decimos «guir-nal-da» con «g» suave."
+          }
+        ]
+      },
+      {
+        "id": "gs-10-s2",
+        "question": "¿Cómo se escribe ese sonido suave con «i»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «gui»: «guirnalda».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «gi»: «girnalda».",
+            "isCorrect": false,
+            "gentleHint": "Sin la «u», sonaría como «girasol». Pon «gui»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Hoy comemos",
+      "sentenceAfter": "con tomate.",
+      "options": ["espaguetis", "espagetis"],
+      "correctOption": "espaguetis"
+    }
+  }
+]

@@ -1,0 +1,605 @@
+[
+  {
+    "id": "sp-01",
+    "moduleId": "silabas-y-palabras",
+    "targetWord": "a ver",
+    "errorPattern": "Separar bien las palabras",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Vamos",
+      "sentenceAfter": "qué hay en la caja.",
+      "options": ["a ver", "aver"],
+      "correctOption": "a ver"
+    },
+    "deducedRuleSummary": "«A ver» son dos palabras distintas y siempre van separadas por un espacio.",
+    "socraticTree": [
+      {
+        "id": "sp-01-s1",
+        "question": "¿«A ver» significa mirar algo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, es «a» + «ver» (mirar).",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, es una sola palabra.",
+            "isCorrect": false,
+            "gentleHint": "Piensa en «vamos a mirar» → «vamos a ver»."
+          }
+        ]
+      },
+      {
+        "id": "sp-01-s2",
+        "question": "¿Cómo se escribe entonces?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Separado: «a ver».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Todo junto: «aver».",
+            "isCorrect": false,
+            "gentleHint": "«Aver» todo junto no existe. Separa las dos palabras."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Voy" },
+        { "text": "aver", "isErrorTarget": true, "correction": "a ver" },
+        { "text": "a" },
+        { "text": "mi" },
+        { "text": "abuela", "suffix": "." }
+      ],
+      "errorWord": "aver",
+      "correctWord": "a ver"
+    }
+  },
+  {
+    "id": "sp-02",
+    "moduleId": "silabas-y-palabras",
+    "targetWord": "a veces",
+    "errorPattern": "Separar expresiones de dos palabras",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Aveces", "isErrorTarget": true, "correction": "A veces" },
+        { "text": "juego" },
+        { "text": "al" },
+        { "text": "escondite", "suffix": "." }
+      ],
+      "errorWord": "Aveces",
+      "correctWord": "A veces"
+    },
+    "deducedRuleSummary": "«A veces» son dos palabras («a» + «veces») y siempre se escriben separadas.",
+    "socraticTree": [
+      {
+        "id": "sp-02-s1",
+        "question": "¿Cuántas palabras hay en «A veces»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dos palabras: «A» y «veces».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una sola palabra.",
+            "isCorrect": false,
+            "gentleHint": "Decimos «a veces», igual que «algunas veces»."
+          }
+        ]
+      },
+      {
+        "id": "sp-02-s2",
+        "question": "¿Qué falta entre «A» y «veces»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Un espacio: «A veces».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Nada, va todo pegado.",
+            "isCorrect": false,
+            "gentleHint": "Cada palabra necesita su espacio para leerse bien."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En clase,",
+      "sentenceAfter": "leemos un cuento en grupo.",
+      "options": ["a veces", "aveces"],
+      "correctOption": "a veces"
+    }
+  },
+  {
+    "id": "sp-03",
+    "moduleId": "silabas-y-palabras",
+    "targetWord": "ma-ri-po-sa",
+    "errorPattern": "Separar palabras en sílabas",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Al dar palmadas, «mariposa» se separa así:",
+      "sentenceAfter": "",
+      "options": ["ma-ri-po-sa", "mar-ip-osa"],
+      "correctOption": "ma-ri-po-sa"
+    },
+    "deducedRuleSummary": "Cada golpe de voz es una sílaba: «ma - ri - po - sa» tiene 4 sílabas.",
+    "socraticTree": [
+      {
+        "id": "sp-03-s1",
+        "question": "Da palmadas diciendo «mariposa». ¿Cuántos golpes oyes?",
+        "options": [
+          {
+            "id": "a",
+            "text": "4 golpes: ma - ri - po - sa.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "3 golpes: mar - ip - osa.",
+            "isCorrect": false,
+            "gentleHint": "Pronúncialo despacio: MA - RI - PO - SA."
+          }
+        ]
+      },
+      {
+        "id": "sp-03-s2",
+        "question": "¿Cuál está bien separada en sílabas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ma-ri-po-sa.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "mar-ip-osa.",
+            "isCorrect": false,
+            "gentleHint": "Cada sílaba suena como un golpe limpio de voz."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Al dar palmadas, «camiseta» se separa así:",
+      "sentenceAfter": "",
+      "options": ["ca-mi-se-ta", "cam-is-eta"],
+      "correctOption": "ca-mi-se-ta"
+    }
+  },
+  {
+    "id": "sp-04",
+    "moduleId": "silabas-y-palabras",
+    "targetWord": "1 sílaba",
+    "errorPattern": "Contar sílabas (palabras cortas)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La palabra «sol» tiene",
+      "sentenceAfter": ".",
+      "options": ["1 sílaba", "2 sílabas"],
+      "correctOption": "1 sílaba"
+    },
+    "deducedRuleSummary": "Las palabras muy cortas como «sol», «pan» o «mar» tienen 1 sola sílaba.",
+    "socraticTree": [
+      {
+        "id": "sp-04-s1",
+        "question": "Di «sol» dando una palmada. ¿Cuántas palmadas das?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Solo 1 palmada: «sol».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "2 palmadas: «so - l».",
+            "isCorrect": false,
+            "gentleHint": "No podemos decir «l» sola sin vocal. Todo va en un golpe."
+          }
+        ]
+      },
+      {
+        "id": "sp-04-s2",
+        "question": "Entonces, ¿cuántas sílabas tiene «sol»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "1 sílaba.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "2 sílabas.",
+            "isCorrect": false,
+            "gentleHint": "Una palmada = 1 sílaba."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La palabra «pan» tiene",
+      "sentenceAfter": ".",
+      "options": ["1 sílaba", "2 sílabas"],
+      "correctOption": "1 sílaba"
+    }
+  },
+  {
+    "id": "sp-05",
+    "moduleId": "silabas-y-palabras",
+    "targetWord": "3 sílabas",
+    "errorPattern": "Contar sílabas (3 golpes)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La palabra «camino» (ca-mi-no) tiene",
+      "sentenceAfter": ".",
+      "options": ["3 sílabas", "2 sílabas"],
+      "correctOption": "3 sílabas"
+    },
+    "deducedRuleSummary": "Cuenta los trocitos de voz: «ca - mi - no» tiene 3 sílabas.",
+    "socraticTree": [
+      {
+        "id": "sp-05-s1",
+        "question": "Separa «camino» en golpes de voz:",
+        "options": [
+          {
+            "id": "a",
+            "text": "ca - mi - no.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "cami - no.",
+            "isCorrect": false,
+            "gentleHint": "«Cami» tiene dos golpes dentro: «ca» y «mi»."
+          }
+        ]
+      },
+      {
+        "id": "sp-05-s2",
+        "question": "¿Cuántas sílabas has contado?",
+        "options": [
+          {
+            "id": "a",
+            "text": "3 sílabas.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "2 sílabas.",
+            "isCorrect": false,
+            "gentleHint": "Cuenta con los dedos: 1 (ca), 2 (mi), 3 (no)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La palabra «paloma» (pa-lo-ma) tiene",
+      "sentenceAfter": ".",
+      "options": ["3 sílabas", "4 sílabas"],
+      "correctOption": "3 sílabas"
+    }
+  },
+  {
+    "id": "sp-06",
+    "moduleId": "silabas-y-palabras",
+    "targetWord": "lo",
+    "errorPattern": "Identificar la sílaba fuerte",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «pelota» (pe-lo-ta), la sílaba que suena más fuerte es",
+      "sentenceAfter": ".",
+      "options": ["lo", "pe"],
+      "correctOption": "lo"
+    },
+    "deducedRuleSummary": "La sílaba fuerte es la que decimos con más fuerza: en «pelota» es «LO» (pe-LO-ta).",
+    "socraticTree": [
+      {
+        "id": "sp-06-s1",
+        "question": "Di «pelota» en voz alta. ¿Cuál suena bien?",
+        "options": [
+          {
+            "id": "a",
+            "text": "pe - LO - ta.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "PE - lo - ta.",
+            "isCorrect": false,
+            "gentleHint": "Prueba a decir «PElota»: suena raro, ¿verdad?"
+          }
+        ]
+      },
+      {
+        "id": "sp-06-s2",
+        "question": "¿Cuál es entonces la sílaba fuerte de «pelota»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«lo».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«pe».",
+            "isCorrect": false,
+            "gentleHint": "La fuerza cae en la sílaba del medio: «lo»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «ventana» (ven-ta-na), la sílaba fuerte es",
+      "sentenceAfter": ".",
+      "options": ["ta", "na"],
+      "correctOption": "ta"
+    }
+  },
+  {
+    "id": "sp-07",
+    "moduleId": "silabas-y-palabras",
+    "targetWord": "col",
+    "errorPattern": "Identificar la sílaba fuerte final",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «caracol» (ca-ra-col), la sílaba fuerte es",
+      "sentenceAfter": ".",
+      "options": ["col", "ca"],
+      "correctOption": "col"
+    },
+    "deducedRuleSummary": "En «caracol» (ca-ra-COL), la sílaba fuerte está al final: «col».",
+    "socraticTree": [
+      {
+        "id": "sp-07-s1",
+        "question": "Di «caracol» en voz alta. ¿Cuál suena natural?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ca - ra - COL.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "CA - ra - col.",
+            "isCorrect": false,
+            "gentleHint": "No decimos «CAracol», subimos la voz al final."
+          }
+        ]
+      },
+      {
+        "id": "sp-07-s2",
+        "question": "¿Cuál es la sílaba fuerte de «caracol»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«col».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«ca».",
+            "isCorrect": false,
+            "gentleHint": "Escucha el final: ca-ra-COL."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «tambor» (tam-bor), la sílaba fuerte es",
+      "sentenceAfter": ".",
+      "options": ["bor", "tam"],
+      "correctOption": "bor"
+    }
+  },
+  {
+    "id": "sp-08",
+    "moduleId": "silabas-y-palabras",
+    "targetWord": "ven- / tana",
+    "errorPattern": "Partir palabras al final de la línea",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Si no cabe «ventana» al final de la línea, la partimos así:",
+      "sentenceAfter": "",
+      "options": ["ven- / tana", "vent- / ana"],
+      "correctOption": "ven- / tana"
+    },
+    "deducedRuleSummary": "Al final de una línea, partimos siempre por sílabas enteras: «ven- / tana».",
+    "socraticTree": [
+      {
+        "id": "sp-08-s1",
+        "question": "¿Cuáles son las sílabas de «ventana»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ven - ta - na.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "vent - a - na.",
+            "isCorrect": false,
+            "gentleHint": "Da palmadas despacio: VEN - TA - NA."
+          }
+        ]
+      },
+      {
+        "id": "sp-08-s2",
+        "question": "¿Dónde podemos poner el guion para cortar bien?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Entre dos sílabas: «ven- / tana».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Rompiendo una sílaba: «vent- / ana».",
+            "isCorrect": false,
+            "gentleHint": "Nunca rompemos una sílaba por la mitad."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Si no cabe «mochila» al final de la línea, la partimos así:",
+      "sentenceAfter": "",
+      "options": ["mo- / chila", "moc- / hila"],
+      "correctOption": "mo- / chila"
+    }
+  },
+  {
+    "id": "sp-09",
+    "moduleId": "silabas-y-palabras",
+    "targetWord": "ami- / go",
+    "errorPattern": "No dejar una vocal sola al final de línea",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Al final de la línea, «amigo» se parte bien así:",
+      "sentenceAfter": "",
+      "options": ["ami- / go", "a- / migo"],
+      "correctOption": "ami- / go"
+    },
+    "deducedRuleSummary": "Nunca dejamos una vocal sola al final de una línea: mejor «ami- / go» que «a- / migo».",
+    "socraticTree": [
+      {
+        "id": "sp-09-s1",
+        "question": "En «a- / migo», ¿qué queda arriba?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal «a» completamente sola.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Dos letras juntas.",
+            "isCorrect": false,
+            "gentleHint": "Mira antes del guion: solo hay una «a»."
+          }
+        ]
+      },
+      {
+        "id": "sp-09-s2",
+        "question": "¿Podemos dejar una vocal sola en una línea?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, mejor «ami- / go».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí, da igual.",
+            "isCorrect": false,
+            "gentleHint": "Regla de oro: nunca dejes una vocal sola al cortar."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Al final de la línea, «abeja» se parte bien así:",
+      "sentenceAfter": "",
+      "options": ["abe- / ja", "a- / beja"],
+      "correctOption": "abe- / ja"
+    }
+  },
+  {
+    "id": "sp-10",
+    "moduleId": "silabas-y-palabras",
+    "targetWord": "por favor",
+    "errorPattern": "Separar bien las palabras frecuentes",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Pásame" },
+        { "text": "el" },
+        { "text": "lápiz," },
+        { "text": "porfavor", "isErrorTarget": true, "correction": "por favor", "suffix": "." }
+      ],
+      "errorWord": "porfavor",
+      "correctWord": "por favor"
+    },
+    "deducedRuleSummary": "«Por favor» son dos palabras distintas («por» + «favor») y van siempre separadas.",
+    "socraticTree": [
+      {
+        "id": "sp-10-s1",
+        "question": "¿Cuántas palabras hay en «por favor»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dos palabras: «por» y «favor».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una sola palabra.",
+            "isCorrect": false,
+            "gentleHint": "Sepáralas: «por» + «favor»."
+          }
+        ]
+      },
+      {
+        "id": "sp-10-s2",
+        "question": "¿Cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con espacio: «por favor».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Pegado: «porfavor».",
+            "isCorrect": false,
+            "gentleHint": "Siempre ponemos un espacio entre «por» y «favor»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El gato saltó",
+      "sentenceAfter": "del sofá.",
+      "options": ["de repente", "derepente"],
+      "correctOption": "de repente"
+    }
+  }
+]

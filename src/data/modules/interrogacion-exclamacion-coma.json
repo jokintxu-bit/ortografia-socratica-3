@@ -1,0 +1,642 @@
+[
+  {
+    "id": "iec-01",
+    "moduleId": "interrogacion-exclamacion-coma",
+    "targetWord": "¿Dónde",
+    "errorPattern": "Abrir y cerrar preguntas (¿...?)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "está mi mochila?",
+      "options": ["¿Dónde", "Dónde"],
+      "correctOption": "¿Dónde"
+    },
+    "deducedRuleSummary": "En español, las preguntas llevan dos signos: «¿» al principio y «?» al final.",
+    "socraticTree": [
+      {
+        "id": "iec-01-s1",
+        "question": "¿Esta frase hace una pregunta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, pregunta dónde está la mochila.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, solo cuenta algo.",
+            "isCorrect": false,
+            "gentleHint": "Mira el signo «?» al final: es una pregunta."
+          }
+        ]
+      },
+      {
+        "id": "iec-01-s2",
+        "question": "En español, ¿qué signo falta al empezar la pregunta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El signo «¿»: «¿Dónde está mi mochila?».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Ninguno, solo el del final.",
+            "isCorrect": false,
+            "gentleHint": "En español abrimos siempre con «¿» y cerramos con «?»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Cuántos", "isErrorTarget": true, "correction": "¿Cuántos" },
+        { "text": "años" },
+        { "text": "tienes", "suffix": "?" }
+      ],
+      "errorWord": "Cuántos",
+      "correctWord": "¿Cuántos"
+    }
+  },
+  {
+    "id": "iec-02",
+    "moduleId": "interrogacion-exclamacion-coma",
+    "targetWord": "¡Qué",
+    "errorPattern": "Abrir y cerrar sorpresas (¡...!)",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Qué", "isErrorTarget": true, "correction": "¡Qué" },
+        { "text": "bonito" },
+        { "text": "es" },
+        { "text": "tu" },
+        { "text": "dibujo", "suffix": "!" }
+      ],
+      "errorWord": "Qué",
+      "correctWord": "¡Qué"
+    },
+    "deducedRuleSummary": "En español, las frases de alegría o sorpresa llevan «¡» al principio y «!» al final.",
+    "socraticTree": [
+      {
+        "id": "iec-02-s1",
+        "question": "¿Qué expresa «Qué bonito es tu dibujo!»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Alegría y sorpresa.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una pregunta.",
+            "isCorrect": false,
+            "gentleHint": "Mira el signo «!» del final: muestra sorpresa."
+          }
+        ]
+      },
+      {
+        "id": "iec-02-s2",
+        "question": "¿Qué signo falta al principio?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El signo «¡»: «¡Qué bonito...!».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No hace falta ninguno.",
+            "isCorrect": false,
+            "gentleHint": "En español ponemos siempre «¡» al empezar y «!» al cerrar."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "suerte hemos tenido hoy!",
+      "options": ["¡Qué", "Qué"],
+      "correctOption": "¡Qué"
+    }
+  },
+  {
+    "id": "iec-03",
+    "moduleId": "interrogacion-exclamacion-coma",
+    "targetWord": "patio?",
+    "errorPattern": "Usar signos pareja (¿ con ?)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "¿Vamos a jugar al",
+      "sentenceAfter": "",
+      "options": ["patio?", "patio!"],
+      "correctOption": "patio?"
+    },
+    "deducedRuleSummary": "Si empezamos con «¿», cerramos con «?» (nunca mezclamos «¿» con «!»).",
+    "socraticTree": [
+      {
+        "id": "iec-03-s1",
+        "question": "¿Con qué signo empieza la frase?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «¿» de pregunta.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «¡» de sorpresa.",
+            "isCorrect": false,
+            "gentleHint": "Mira la primera palabra: «¿Vamos...»."
+          }
+        ]
+      },
+      {
+        "id": "iec-03-s2",
+        "question": "¿Cuál es la pareja de «¿» al final?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«?»: «patio?».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«!»: «patio!».",
+            "isCorrect": false,
+            "gentleHint": "Cada signo va con su pareja: ¿ con ? y ¡ con !."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "¡Hemos" },
+        { "text": "ganado" },
+        { "text": "el" },
+        { "text": "partido?", "isErrorTarget": true, "correction": "partido!" }
+      ],
+      "errorWord": "partido?",
+      "correctWord": "partido!"
+    }
+  },
+  {
+    "id": "iec-04",
+    "moduleId": "interrogacion-exclamacion-coma",
+    "targetWord": "tarde?",
+    "errorPattern": "Sin punto extra detrás de ? o !",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "¿Qué" },
+        { "text": "hacemos" },
+        { "text": "esta" },
+        { "text": "tarde?.", "isErrorTarget": true, "correction": "tarde?" }
+      ],
+      "errorWord": "tarde?.",
+      "correctWord": "tarde?"
+    },
+    "deducedRuleSummary": "Los signos «?» y «!» ya tienen su propio puntito debajo. ¡No pongas otro punto detrás!",
+    "socraticTree": [
+      {
+        "id": "iec-04-s1",
+        "question": "Mira el signo «?» muy de cerca. ¿Qué tiene debajo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ya lleva su propio punto.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No tiene punto.",
+            "isCorrect": false,
+            "gentleHint": "Fíjate abajo del «?»: ¡ya tiene un puntito!"
+          }
+        ]
+      },
+      {
+        "id": "iec-04-s2",
+        "question": "¿Hace falta poner otro punto detrás de «?»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No: «tarde?».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí: «tarde?.».",
+            "isCorrect": false,
+            "gentleHint": "Nunca ponemos punto después de «?» o «!»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "¡Qué bien lo pasamos",
+      "sentenceAfter": "",
+      "options": ["ayer!", "ayer!."],
+      "correctOption": "ayer!"
+    }
+  },
+  {
+    "id": "iec-05",
+    "moduleId": "interrogacion-exclamacion-coma",
+    "targetWord": "peras,",
+    "errorPattern": "Coma para separar cosas en una lista",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Compré manzanas,",
+      "sentenceAfter": "fresas y uvas.",
+      "options": ["peras,", "peras"],
+      "correctOption": "peras,"
+    },
+    "deducedRuleSummary": "Usamos la coma (,) para separar las palabras de una lista: «manzanas, peras, fresas y uvas».",
+    "socraticTree": [
+      {
+        "id": "iec-05-s1",
+        "question": "¿Qué estamos escribiendo en «manzanas, peras, fresas y uvas»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una lista de frutas.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una sola fruta.",
+            "isCorrect": false,
+            "gentleHint": "Hay cuatro frutas seguidas: es una lista."
+          }
+        ]
+      },
+      {
+        "id": "iec-05-s2",
+        "question": "¿Qué signo separa «peras» de «fresas» en la lista?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una coma: «peras,».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Nada: «peras fresas».",
+            "isCorrect": false,
+            "gentleHint": "Sin coma parece todo junto. Separa las cosas con coma."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "En" },
+        { "text": "mi" },
+        { "text": "estuche" },
+        { "text": "hay" },
+        { "text": "lápiz," },
+        { "text": "goma", "isErrorTarget": true, "correction": "goma," },
+        { "text": "regla" },
+        { "text": "y" },
+        { "text": "tijeras", "suffix": "." }
+      ],
+      "errorWord": "goma",
+      "correctWord": "goma,"
+    }
+  },
+  {
+    "id": "iec-06",
+    "moduleId": "interrogacion-exclamacion-coma",
+    "targetWord": "azul y",
+    "errorPattern": "Sin coma antes de «y» en listas cortas",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Pinté con rojo, amarillo,",
+      "sentenceAfter": "verde.",
+      "options": ["azul y", "azul, y"],
+      "correctOption": "azul y"
+    },
+    "deducedRuleSummary": "Antes de la última cosa de la lista ponemos «y» sin coma delante: «azul y verde».",
+    "socraticTree": [
+      {
+        "id": "iec-06-s1",
+        "question": "¿Qué palabra une los dos últimos colores de la lista?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La palabra «y».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Un punto.",
+            "isCorrect": false,
+            "gentleHint": "Mira entre «azul» y «verde»: está la «y»."
+          }
+        ]
+      },
+      {
+        "id": "iec-06-s2",
+        "question": "Si ya está la «y», ¿ponemos coma justo antes?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No: «azul y verde».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sí: «azul, y verde».",
+            "isCorrect": false,
+            "gentleHint": "La «y» ya hace el trabajo de la coma al final de la lista."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Tengo" },
+        { "text": "perro," },
+        { "text": "gato,", "isErrorTarget": true, "correction": "gato" },
+        { "text": "y" },
+        { "text": "tortuga", "suffix": "." }
+      ],
+      "errorWord": "gato,",
+      "correctWord": "gato"
+    }
+  },
+  {
+    "id": "iec-07",
+    "moduleId": "interrogacion-exclamacion-coma",
+    "targetWord": "¿vienes",
+    "errorPattern": "Abrir ¿ justo donde empieza la pregunta",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Marta,",
+      "sentenceAfter": "a jugar conmigo?",
+      "options": ["¿vienes", "vienes"],
+      "correctOption": "¿vienes"
+    },
+    "deducedRuleSummary": "El signo «¿» va justo donde empieza la pregunta: «Marta, ¿vienes a jugar?».",
+    "socraticTree": [
+      {
+        "id": "iec-07-s1",
+        "question": "¿Dónde empieza la pregunta en «Marta, vienes a jugar conmigo?»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En la palabra «vienes».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En «conmigo».",
+            "isCorrect": false,
+            "gentleHint": "Primero llamamos a Marta; luego preguntamos: «¿vienes...»."
+          }
+        ]
+      },
+      {
+        "id": "iec-07-s2",
+        "question": "¿Qué signo falta delante de «vienes»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«¿»: «¿vienes».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Ninguno: «vienes».",
+            "isCorrect": false,
+            "gentleHint": "Toda pregunta necesita «¿» justo donde empieza."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Mamá," },
+        { "text": "puedo", "isErrorTarget": true, "correction": "¿puedo" },
+        { "text": "ver" },
+        { "text": "un" },
+        { "text": "cuento", "suffix": "?" }
+      ],
+      "errorWord": "puedo",
+      "correctWord": "¿puedo"
+    }
+  },
+  {
+    "id": "iec-08",
+    "moduleId": "interrogacion-exclamacion-coma",
+    "targetWord": "Iker,",
+    "errorPattern": "Coma después de llamar a alguien",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "pásame la goma.",
+      "options": ["Iker,", "Iker"],
+      "correctOption": "Iker,"
+    },
+    "deducedRuleSummary": "Cuando llamamos a alguien por su nombre, ponemos una coma detrás: «Iker, pásame la goma».",
+    "socraticTree": [
+      {
+        "id": "iec-08-s1",
+        "question": "Al decir «Iker, pásame la goma», ¿hacemos una pequeña pausa tras «Iker»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, llamamos a Iker y luego hablamos.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, se lee todo sin parar.",
+            "isCorrect": false,
+            "gentleHint": "Dilo en voz alta: «Iker... pásame la goma»."
+          }
+        ]
+      },
+      {
+        "id": "iec-08-s2",
+        "question": "¿Qué signo marca esa pequeña pausa tras el nombre?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La coma: «Iker,».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Nada: «Iker».",
+            "isCorrect": false,
+            "gentleHint": "Al hablar a alguien, separamos su nombre con una coma."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Ana", "isErrorTarget": true, "correction": "Ana," },
+        { "text": "cierra" },
+        { "text": "la" },
+        { "text": "puerta" },
+        { "text": "por" },
+        { "text": "favor", "suffix": "." }
+      ],
+      "errorWord": "Ana",
+      "correctWord": "Ana,"
+    }
+  },
+  {
+    "id": "iec-09",
+    "moduleId": "interrogacion-exclamacion-coma",
+    "targetWord": "¡Cuidado",
+    "errorPattern": "Abrir y cerrar avisos (¡...!)",
+    "prompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Cuidado", "isErrorTarget": true, "correction": "¡Cuidado" },
+        { "text": "con" },
+        { "text": "el" },
+        { "text": "charco", "suffix": "!" }
+      ],
+      "errorWord": "Cuidado",
+      "correctWord": "¡Cuidado"
+    },
+    "deducedRuleSummary": "Los avisos y gritos de alegría llevan siempre «¡» al principio y «!» al final.",
+    "socraticTree": [
+      {
+        "id": "iec-09-s1",
+        "question": "Mira el final de «Cuidado con el charco!». ¿Qué signo cierra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El signo «!».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "El signo «?».",
+            "isCorrect": false,
+            "gentleHint": "Es un aviso con «!» al final."
+          }
+        ]
+      },
+      {
+        "id": "iec-09-s2",
+        "question": "¿Qué signo falta al principio para que esté completo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«¡»: «¡Cuidado con el charco!».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Ninguno.",
+            "isCorrect": false,
+            "gentleHint": "En español nunca dejamos el «!» solo: abre con «¡»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "qué golazo!",
+      "options": ["¡Bravo,", "Bravo,"],
+      "correctOption": "¡Bravo,"
+    }
+  },
+  {
+    "id": "iec-10",
+    "moduleId": "interrogacion-exclamacion-coma",
+    "targetWord": "lunes,",
+    "errorPattern": "Lista de tres elementos con coma e «y»",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Tengo deporte los",
+      "sentenceAfter": "miércoles y viernes.",
+      "options": ["lunes,", "lunes"],
+      "correctOption": "lunes,"
+    },
+    "deducedRuleSummary": "En una lista de tres cosas, ponemos coma entre las dos primeras y «y» antes de la última.",
+    "socraticTree": [
+      {
+        "id": "iec-10-s1",
+        "question": "¿Cuántos días aparecen en esta lista?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tres días: lunes, miércoles y viernes.",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Solo un día.",
+            "isCorrect": false,
+            "gentleHint": "Cuéntalos: lunes (1), miércoles (2) y viernes (3)."
+          }
+        ]
+      },
+      {
+        "id": "iec-10-s2",
+        "question": "¿Qué separa el primer día del segundo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una coma: «lunes,».",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Nada: «lunes miércoles».",
+            "isCorrect": false,
+            "gentleHint": "Separamos los elementos de una lista con coma."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "tokens": [
+        { "text": "Desayuno" },
+        { "text": "leche", "isErrorTarget": true, "correction": "leche," },
+        { "text": "pan" },
+        { "text": "y" },
+        { "text": "fruta", "suffix": "." }
+      ],
+      "errorWord": "leche",
+      "correctWord": "leche,"
+    }
+  }
+]
