@@ -109,7 +109,7 @@ export function SocraticTrainer({ moduleId }: { moduleId: SaberId }) {
             className="mt-6 inline-flex items-center gap-2 rounded-full border-b-4 border-rose-700 bg-rose-500 px-6 py-3 font-extrabold text-white hover:bg-rose-400"
           >
             <ArrowLeft className="h-4 w-4" />
-            Volver al Mapa
+            Volver al mapa
           </Link>
         </div>
       </main>
@@ -274,7 +274,7 @@ function ActiveTrainerSession({
                 className="inline-flex items-center justify-center gap-2 rounded-full border-b-4 border-rose-700 bg-rose-500 px-6 py-3.5 text-base font-extrabold text-white shadow-xs transition-all hover:bg-rose-400 active:translate-y-1 active:border-b-0"
               >
                 <Compass className="h-5 w-5" />
-                <span>Volver al Mapa</span>
+                <span>Volver al mapa</span>
               </Link>
               <button
                 type="button"
@@ -289,7 +289,7 @@ function ActiveTrainerSession({
                 className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-slate-200 bg-slate-50 px-5 py-3.5 text-sm font-extrabold text-slate-700 transition-colors hover:bg-slate-100"
               >
                 <GraduationCap className="h-4 w-4" />
-                <span>Ver Panel Docente</span>
+                <span>Ver panel docente</span>
               </Link>
             </div>
           </div>
@@ -456,7 +456,7 @@ function ActiveTrainerSession({
               className="inline-flex items-center gap-1.5 rounded-full border-2 border-rose-200 bg-white px-4 py-2 text-sm font-extrabold text-rose-900 shadow-2xs transition-colors hover:bg-rose-50"
             >
               <ArrowLeft className="h-4 w-4" />
-              <span>Mapa de Saberes</span>
+              <span>Mapa de saberes</span>
             </Link>
 
             <div className="text-right">

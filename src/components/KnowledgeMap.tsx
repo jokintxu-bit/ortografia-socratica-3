@@ -189,7 +189,7 @@ export function KnowledgeMap() {
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-rose-300 bg-white px-4 py-1.5 text-xs font-extrabold uppercase tracking-wide text-rose-800 shadow-2xs">
                   <Sparkles className="h-3.5 w-3.5 text-rose-500" />
-                  3.º de Primaria · 2.º Ciclo LOMLOE
+                  3.º de Primaria · 2.º ciclo LOMLOE
                 </span>
               </div>
 
@@ -361,7 +361,7 @@ export function KnowledgeMap() {
                 Mapa completo de saberes ({activeModules.length} módulos)
               </h2>
               <p className="mt-1 text-sm font-semibold text-slate-600">
-                Itinerario de 3.º de Primaria (Decreto 77/2023 · 2.º Ciclo
+                Itinerario de 3.º de Primaria (Decreto 77/2023 · 2.º ciclo
                 LOMLOE) con retos interactivos y tutoría socrática
               </p>
             </div>
@@ -496,7 +496,7 @@ export function KnowledgeMap() {
                 Currículo completo · 3.º
               </span>
               <h2 className="font-display mt-2 text-2xl font-extrabold text-slate-900">
-                Próximos saberes · Segundo Ciclo LOMLOE
+                Próximos saberes · segundo ciclo LOMLOE
               </h2>
               <p className="mt-1 text-sm font-semibold text-slate-600">
                 Bloques previstos para el itinerario de 3.º de Primaria

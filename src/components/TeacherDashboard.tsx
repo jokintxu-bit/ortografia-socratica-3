@@ -102,7 +102,7 @@ export function TeacherDashboard() {
             <Lock className="h-8 w-8" />
           </div>
           <h1 className="font-display mt-4 text-2xl font-extrabold text-slate-900">
-            Panel Docente · Acceso restringido
+            Panel docente · Acceso restringido
           </h1>
           <p className="mt-2 text-sm font-semibold leading-relaxed text-slate-600">
             Inicia sesión con tu cuenta Google de profesorado autorizada para
@@ -132,7 +132,7 @@ export function TeacherDashboard() {
               className="inline-flex items-center justify-center gap-1.5 rounded-full border-2 border-slate-200 bg-white px-5 py-3 text-sm font-extrabold text-slate-700 hover:bg-slate-50"
             >
               <ArrowLeft className="h-4 w-4" />
-              <span>Volver al Mapa</span>
+              <span>Volver al mapa</span>
             </Link>
           </div>
         </div>
@@ -232,7 +232,7 @@ export function TeacherDashboard() {
             <div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="rounded-full bg-rose-100 px-3 py-0.5 text-xs font-extrabold uppercase tracking-wide text-rose-800">
-                Panel Docente · 3.º Primaria
+                Panel docente · 3.º Primaria
               </span>
               {isCloudTeacherMode ? (
                 <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-800">
@@ -268,7 +268,7 @@ export function TeacherDashboard() {
               className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 transition-colors hover:bg-slate-50"
             >
               <ArrowLeft className="h-4 w-4" />
-              <span>Mapa de Saberes</span>
+              <span>Mapa de saberes</span>
             </Link>
 
             <button
@@ -494,7 +494,7 @@ export function TeacherDashboard() {
         <section className="mb-8 overflow-hidden rounded-3xl border-2 border-slate-200/80 bg-white shadow-xs">
           <div className="border-b border-slate-100 px-6 py-4">
             <h2 className="text-lg font-extrabold text-slate-900">
-              Resumen por Saber Básico (LOMLOE)
+              Resumen por saber básico (LOMLOE)
             </h2>
             <p className="text-xs font-medium text-slate-500">
               Comparativa de aciertos directos frente a resolución con guía
@@ -506,7 +506,7 @@ export function TeacherDashboard() {
             <table className="w-full min-w-[680px] border-collapse text-left text-sm">
               <thead>
                 <tr className="border-b border-slate-100 bg-slate-50/80 text-xs font-extrabold uppercase tracking-wide text-slate-500">
-                  <th className="px-6 py-3.5">Saber Básico</th>
+                  <th className="px-6 py-3.5">Saber básico</th>
                   <th className="px-4 py-3.5 text-center">Aciertos directos</th>
                   <th className="px-4 py-3.5 text-center">
                     Tras guía socrática

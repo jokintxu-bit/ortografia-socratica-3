@@ -28,7 +28,7 @@ export function AppFooter() {
             </p>
             <p className="font-semibold text-slate-600">
               Aplicación educativa para 3.º de Educación Primaria (Decreto
-              77/2023 · LOMLOE · Lectura Fácil).
+              77/2023 · LOMLOE · lectura fácil).
             </p>
           </div>
         </div>
@@ -37,7 +37,7 @@ export function AppFooter() {
         <div className="max-w-md rounded-3xl border-2 border-rose-200/80 bg-[#FFF7F5] px-4 py-3.5 text-[11px] leading-relaxed text-slate-700">
           <p className="flex items-center gap-1.5 font-extrabold text-slate-900">
             <Cpu className="h-3.5 w-3.5 shrink-0 text-rose-600" />
-            <span>Transparencia sobre el uso de Inteligencia Artificial</span>
+            <span>Transparencia sobre el uso de inteligencia artificial</span>
           </p>
           <p className="mt-1 font-semibold">
             Desarrollo técnico, estructuración curricular y redacción inicial de

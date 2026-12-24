@@ -64,7 +64,7 @@ export function AppHeader() {
                   Ortografía Socrática 3.º
                 </span>
                 <span className="hidden rounded-full bg-rose-100 px-2.5 py-0.5 text-xs font-extrabold text-rose-800 sm:inline-flex">
-                  3.º · 2.º Ciclo
+                  3.º · 2.º ciclo
                 </span>
               </div>
               <p className="text-[11px] font-bold text-slate-500 sm:text-xs">
@@ -157,7 +157,7 @@ export function AppHeader() {
             }`}
           >
             <GraduationCap className="h-4 w-4" />
-            <span>{isTeacherView ? "Volver al Mapa" : "Panel Docente"}</span>
+            <span>{isTeacherView ? "Volver al mapa" : "Panel docente"}</span>
           </Link>
         </div>
       </div>
